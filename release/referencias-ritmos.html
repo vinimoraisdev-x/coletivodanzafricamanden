@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Referências dos ritmos · Uma História de Encontros</title>
+  <style>
+    @font-face {
+      font-family: "Miskan";
+      src: url("fonts/Miskan.otf") format("opentype");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Regular.otf") format("opentype");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Medium.otf") format("opentype");
+      font-weight: 500;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Bold.otf") format("opentype");
+      font-weight: 700;
+    }
+
+    :root {
+      --ink: #1a0c08;
+      --muted: #5c463c;
+      --clay: #d35400;
+      --paper: #fbf7f0;
+      --surface: #f3e8d7;
+      --line: rgba(211, 84, 0, 0.28);
+      --night: #0a0604;
+    }
+
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Made Tommy", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      font-size: 10.5pt;
+      line-height: 1.45;
+    }
+    h1, h2, h3 { font-family: "Miskan", Georgia, serif; font-weight: 400; margin: 0; }
+    p { margin: 0 0 3mm; }
+    a { color: var(--clay); text-decoration: none; }
+    ul, ol { margin: 0 0 3.5mm; padding-left: 5mm; }
+    li { margin: 0 0 1.4mm; }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+      padding: 16mm 16mm 18mm;
+      break-after: page;
+      page-break-after: always;
+    }
+    .page:last-child { break-after: auto; }
+
+    .kicker {
+      font-size: 8pt;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--clay);
+      margin: 0 0 2mm;
+    }
+    h1 { font-size: 28pt; line-height: 1.05; margin-bottom: 4mm; }
+    h2 { font-size: 18pt; line-height: 1.15; margin: 0 0 3mm; }
+    h3 { font-size: 13pt; margin: 5mm 0 2mm; }
+    .lead { font-size: 11.5pt; color: var(--muted); max-width: 165mm; }
+
+    .cover {
+      background: var(--night);
+      color: #f7efe3;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cover .kicker { color: #f1c40f; }
+    .cover .lead { color: rgba(247, 239, 227, 0.78); }
+    .cover-meta { font-size: 9.5pt; color: rgba(247, 239, 227, 0.7); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 5mm;
+      font-size: 8.6pt;
+    }
+    th, td {
+      border-bottom: 0.3mm solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      padding: 1.8mm 1.6mm;
+    }
+    th {
+      font-size: 7.4pt;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--clay);
+      font-weight: 500;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 4mm;
+      padding: 4mm 4.5mm;
+      margin: 0 0 4mm;
+    }
+    .meta {
+      display: grid;
+      grid-template-columns: 32mm 1fr;
+      gap: 1mm 3mm;
+      margin: 0 0 3.5mm;
+      font-size: 9.5pt;
+    }
+    .meta dt { color: var(--clay); font-weight: 500; }
+    .meta dd { margin: 0; }
+    .note {
+      border-left: 1.2mm solid var(--clay);
+      padding: 0 0 0 3.5mm;
+      color: var(--muted);
+      margin: 0 0 4mm;
+    }
+    .refs { font-size: 9pt; }
+    .refs li { margin-bottom: 2mm; }
+    .small { font-size: 8.5pt; color: var(--muted); }
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4mm;
+    }
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div>
+      <p class="kicker">DanzÁfrica Mandén · documento de estudo</p>
+      <h1>Referências dos ritmos</h1>
+      <p class="lead">Fontes usadas para reescrever os dez atos de <em>Uma História de Encontros</em>, separadas por ritmo, com as relações de povo, região, ocasião e peças vizinhas.</p>
+    </div>
+    <div class="cover-meta">
+      <p>Roteiro da estreia: Sofa, Sinte, Kono, Yankadi, Soko, Mane, Maraka, Kuku, Konowulen e Djole.</p>
+      <p>Este arquivo não substitui a transmissão oral das mestras e dos mestres. Ele organiza o que as fontes escritas e discográficas permitem afirmar.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Como ler</p>
+    <h2>O que este arquivo separa</h2>
+    <p>Cada ritmo tem ficha própria: o que o site afirma, o que as fontes sustentam, onde elas divergem, quais peças vizinhas não devem ser confundidas com ele, e a bibliografia daquele ato.</p>
+    <p>Há três camadas de relação:</p>
+    <ol>
+      <li><strong>O espetáculo.</strong> A imprensa e a ficha técnica dizem a ordem dos dez atos, os instrumentos djembe e krin, e o destaque da Moribayassa. Elas não descrevem a origem de cada ritmo.</li>
+      <li><strong>A tradição de cada peça.</strong> Povo, região, ocasião e instrumento original vêm de mestres, livros, discos e páginas de referência.</li>
+      <li><strong>O trabalho do coletivo.</strong> Yankadi, Makru, Konowulen e Djole já aparecem no acervo Presença Africana. Isso liga o roteiro à pesquisa anterior do Mandén, sem transformar o vídeo em prova etnográfica da origem.</li>
+    </ol>
+
+    <h3>Fontes do espetáculo</h3>
+    <ul class="refs">
+      <li>Revista Continente, 6 ago. 2025. “DanzÁfrica Mandén celebra tradição Malinke.” Sequência dos dez ritmos, djembe e krin, Moribayassa, ficha técnica. <a href="https://revistacontinente.com.br/secoes/musica/danzafrica-manden-celebra-tradicao-malinke">revistacontinente.com.br</a></li>
+      <li>Revista O Grito!, 6 ago. 2025. Serviço da estreia: 8 ago. 2025, 19h, Teatro Fernando Santa Cruz. <a href="https://revistaogrito.com/danzafrica-manden-apresenta-espetaculo-sobre-tradicao-malinke-em-olinda/">revistaogrito.com</a></li>
+      <li>Áfricas Play, 22 ago. 2025. Texto de Daniel Lima com a ficha técnica completa. <a href="https://www.africas.com.br/noticia/tradicao-cultural-malinke-e-compartilhada-pelo-danzafrica-manden-em-pernambuco">africas.com.br</a></li>
+      <li>Canal do coletivo no YouTube. Registro da estreia e ficha técnica. <a href="https://www.youtube.com/watch?v=zyE3uSjGHCI">youtube.com/watch?v=zyE3uSjGHCI</a></li>
+      <li>Cartaz da estreia, acervo do projeto: 19h, 8 de agosto de 2025, Teatro Fernando Santa Cruz, Largo do Varadouro.</li>
+    </ul>
+
+    <h3>Fontes transversais</h3>
+    <ul class="refs">
+      <li>Billmeier, Uschi, e Mamady Keïta. 1999. <em>A Life for the Djembe: Traditional Rhythms of the Malinke</em>. Base de várias fichas de Sofa, Yankadi, Soko, Kuku e Djole.</li>
+      <li>Konaté, Famoudou. 1991. <em>Rhythmen der Malinke</em>. Citado nas páginas de Sofa e Soko.</li>
+      <li>Mandebala.net. Compilação de liner notes e livros, ritmo a ritmo. <a href="https://www.mandebala.net">mandebala.net</a></li>
+      <li>Paul Nas, WAP-pages. Notação e síntese de fontes. <a href="https://www.paulnas.nl">paulnas.nl</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Mapa</p>
+    <h2>Relações entre os dez atos</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Ato</th>
+          <th>Ritmo</th>
+          <th>Povo</th>
+          <th>Região</th>
+          <th>Ocasião / família</th>
+          <th>Liga-se a</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>01</td><td>Sofa</td><td>Malinke</td><td>Alta Guiné</td><td>Cavalaria, louvor, luto</td><td>Bolon; griots da guerra</td></tr>
+        <tr><td>02</td><td>Sinte</td><td>Nalu</td><td>Boké, costa</td><td>Iniciação, depois festa</td><td>Krin; djembe e krin do espetáculo</td></tr>
+        <tr><td>03</td><td>Kono</td><td>Repertório mandinga</td><td>Guiné</td><td>Peça de palco e escola</td><td>Könö = pássaro; Könönari, peça vizinha</td></tr>
+        <tr><td>04</td><td>Yankadi</td><td>Susu</td><td>Baixa Guiné</td><td>Cortejo</td><td>Makru; Presença Africana</td></tr>
+        <tr><td>05</td><td>Soko</td><td>Malinke / Komanko</td><td>Faranah</td><td>Bilakoro, iniciação</td><td>Soli; Bakutuna djalonké</td></tr>
+        <tr><td>06</td><td>Mane</td><td>Susu</td><td>Baixa Guiné</td><td>Dança das mulheres</td><td>Guiné Faré; balafon</td></tr>
+        <tr><td>07</td><td>Maraka</td><td>Soninke</td><td>Kayes, Mali</td><td>Casamento, visita, festa</td><td>Marakadon; tamani</td></tr>
+        <tr><td>08</td><td>Kuku</td><td>Manian / Konianke</td><td>Beyla, floresta</td><td>Mulheres, pesca, festa</td><td>Djembe grave, depois dunun</td></tr>
+        <tr><td>09</td><td>Konowulen</td><td>Malinke</td><td>Hamanah</td><td>Família Dununba</td><td>Dji / Konowulen 2; Presença Africana</td></tr>
+        <tr><td>10</td><td>Djole</td><td>Temne</td><td>Serra Leoa e fronteira</td><td>Máscara, festa</td><td>Siko; Conacri; Presença Africana</td></tr>
+      </tbody>
+    </table>
+
+    <div class="two">
+      <div class="card">
+        <p class="kicker">Por povo</p>
+        <p><strong>Malinke:</strong> Sofa, Soko, Konowulen. Kono circula nesse repertório de escola e disco.</p>
+        <p><strong>Susu:</strong> Yankadi e Mane. Os dois vêm da Baixa Guiné, mas um é cortejo e o outro é dança das mulheres.</p>
+        <p><strong>Outros povos:</strong> Sinte é Nalu; Maraka é Soninke; Kuku é Manian; Djole é Temne. O roteiro atravessa o Mandén e os povos vizinhos.</p>
+      </div>
+      <div class="card">
+        <p class="kicker">Por instrumento</p>
+        <p><strong>Krin:</strong> origem de Sinte. A imprensa cita o krin na musicalidade do espetáculo.</p>
+        <p><strong>Bolon:</strong> origem de Sofa, antes do djembe.</p>
+        <p><strong>Balafon:</strong> Mane tradicional.</p>
+        <p><strong>Tamani:</strong> Maraka tradicional no Mali.</p>
+        <p><strong>Siko:</strong> origem de Djole.</p>
+        <p><strong>Djembe e dunun:</strong> forma de palco e de escola da maior parte do roteiro.</p>
+      </div>
+    </div>
+
+    <div class="note">
+      Pares que não podem ser fundidos: Yankadi e Makru são duas partes do mesmo cortejo. Konowulen 1 e Dji / Konowulen 2 homenageiam a mesma pessoa, mas são peças distintas. Kono e Könönari compartilham a imagem do pássaro e não são o mesmo ritmo. Kon, o ritmo de abertura do Dununba, não é Kono. Soko anuncia a iniciação; Soli marca outra etapa do mesmo ciclo.
+    </div>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 01</p>
+    <h2>Sofa</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Alta Guiné · Malinke. Guerreiros a cavalo, louvor e bravura.</dd>
+      <dt>Povo e região</dt><dd>Malinke; Kouroussa, Kankan e Faranah.</dd>
+      <dt>Ocasião</dt><dd>Partida e regresso dos guerreiros a cavalo; também a morte de um homem importante.</dd>
+      <dt>Instrumento</dt><dd>Bolon e griots da guerra; depois djembe e dunun.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Em malinke, <em>sofa</em> significa guerreiro. Mamady Keïta descreve o ritmo como acompanhamento da cavalaria. Famoudou Konaté diz ter visto os cavalos treinados dançarem com o cavaleiro, e registra um ciclo de 16 pulsações. Também se toca no enterro de uma pessoa importante.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>Abre o roteiro do espetáculo, conforme a sequência publicada pela imprensa.</li>
+      <li>Liga-se a Soko e Konowulen pelo universo malinke da Alta Guiné, sem ser da mesma família ritual.</li>
+      <li>Não deve ser lido só como “ritmo do Império do Mali” em sentido genérico: as fontes localizam a prática na Alta Guiné e na memória da cavalaria.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Konaté, Famoudou. 1991. <em>Rhythmen der Malinke</em>, pp. 70-1. Via <a href="https://www.mandebala.net/references/sofa.php">mandebala.net/references/sofa.php</a></li>
+      <li>Billmeier e Keïta. 1999. Verbete Sofa: guerreiro, cavalaria, bolon. Mesma página Mandebala.</li>
+      <li>Blanc, Serge. 1997. <em>African Percussion: The Djembe</em>. Origem em Kouroussa, Kankan e Faranah.</li>
+      <li>TonTinKan. “Sofa means warrior in Malinke language.” <a href="https://tontinkan.net/wp/sofa/">tontinkan.net/wp/sofa</a></li>
+      <li>Paul Nas. “Sofa / Limbaji Toko.” <a href="https://www.paulnas.nl/wap/pdfen/Sofa%20en.pdf">paulnas.nl</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 02</p>
+    <h2>Sinte</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Boké · povo Nalu. Iniciação, celebração e krin.</dd>
+      <dt>Povo e região</dt><dd>Nalu; Boké, litoral da Guiné. Algumas fontes aproximam Nalu e Susu.</dd>
+      <dt>Ocasião</dt><dd>Preparação da iniciação dos jovens; depois, festas ao longo do ano.</dd>
+      <dt>Instrumento</dt><dd>Grandes krins, às vezes tocados a três; depois djembe e dunun.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Sinte é celebração Nalu em torno de Boké. O guia do Mann Center descreve a dança como preparação da iniciação. TonTinKan registra o krin grande tocado a três. M’Bemba Bangoura conta que Bangaly Bangoura levou a peça à capital e que a versão para djembe se difundiu nos anos 1990.</p>
+    <h3>Divergências</h3>
+    <p>Djembe Gorilla traduz Sinte como “step in the fire” e fala em dança mascarada anual. Essa leitura não foi adotada no site, porque as outras fontes consultadas descrevem iniciação, krin e festa.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>É o elo mais direto com o krin citado pela imprensa do espetáculo.</li>
+      <li>Vem da costa, como Yankadi, Mane e Djole, mas o povo de origem é Nalu, não Susu nem Temne.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Mann Center. <em>West African Rhythm &amp; Dance Activity Guide</em>. Sinte, Boké, Nalu, krin. <a href="https://highmarkmann.org/sites/default/files/2021-02/west_african_activity_guide.pdf">PDF</a></li>
+      <li>TonTinKan. “Sinte.” <a href="https://tontinkan.net/wp/sinte/">tontinkan.net/wp/sinte</a></li>
+      <li>Wula Drum. Histórico de M’Bemba Bangoura e Bangaly Bangoura. <a href="https://wuladrum.com/en-gb/products/20-m-playalong-vol-6-sinte">wuladrum.com</a></li>
+      <li>Djembe Gorilla. Verbete divergente. <a href="https://djembegorilla.com/library/view/sinte/">djembegorilla.com</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 03</p>
+    <h2>Kono</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Repertório mandinga · Guiné. Könö, o pássaro, no repertório de palco.</dd>
+      <dt>Povo e região</dt><dd>Peça do repertório mandinga difundido na Guiné e nas escolas de djembe.</dd>
+      <dt>Ocasião</dt><dd>As fontes consultadas não fixam um único ritual de origem para este Kono.</dd>
+      <dt>Instrumento</dt><dd>Djembe e dunun, na forma em que a peça circula hoje.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>A imprensa do espetáculo só confirma o nome e a posição: terceiro ato. Mamady Keïta gravou <em>Könö</em> como faixa 11 de <em>Nankama</em>, 1992. Em malinke, <em>könö</em> pode significar pássaro, conforme o tom. A peça aparece no currículo de escola de djembe ao lado de Djole, Soko e Kuku.</p>
+    <h3>O que não foi afirmado</h3>
+    <p>Não há, nas fontes abertas consultadas, base segura para dizer que este Kono é de Wassolon, nem que a dança imita o voo. Djembe Gorilla atribui a composição a Mamady Keïta; essa atribuição não foi repetida no site, porque o disco <em>Nankama</em> apresenta a faixa no repertório mandinga, sem essa nota.</p>
+    <h3>Peças vizinhas, que não são este ato</h3>
+    <ul>
+      <li><strong>Könönari:</strong> “o pássaro na árvore”, dança malinke das mulheres.</li>
+      <li><strong>Könönayiri:</strong> “o pássaro voa sobre muitas árvores”, família Dya.</li>
+      <li><strong>Toubala Kono:</strong> canto ligado a N’Goron, povo Senufo.</li>
+      <li><strong>Kon:</strong> primeiro ritmo do Dununba, outro nome e outra função.</li>
+      <li><strong>Konden:</strong> máscara malinke, por vezes grafada perto de Kono.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>MusicBrainz. Mamady Keïta, <em>Nankama</em>, 1992, faixa Könö. <a href="https://musicbrainz.org/release/60478592-c79d-41c9-852b-49beb7d25516">musicbrainz.org</a></li>
+      <li>Revista Continente e Áfricas Play. Kono como terceiro ritmo do roteiro.</li>
+      <li>Paul Nas / BOX. Könönari: könö = pássaro, ri = árvore. <a href="https://www.paulnas.nl/kononari/">paulnas.nl/kononari</a></li>
+      <li>Djembe-Videos. Kononayiri. <a href="https://djembe-videos.com/kononayiri/">djembe-videos.com/kononayiri</a></li>
+      <li>Djembefola. Lista de ritmos mandingas, com Kono, Kononari e Konowoulen separados. <a href="https://djembefola.com/learn/djembe-rhythms">djembefola.com</a></li>
+      <li>Fórum Djembefola. Mamady e Monette sobre os sentidos de <em>kono</em>. <a href="https://www.djembefola.com/board/viewtopic.php?t=3731">djembefola.com</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 04</p>
+    <h2>Yankadi</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Baixa Guiné · Susu. Cortejo lento, em diálogo com o Makru.</dd>
+      <dt>Povo e região</dt><dd>Susu; Fria e Coyah, sudoeste da Guiné.</dd>
+      <dt>Ocasião</dt><dd>Festas de jovens, casamentos, batizados, encontros entre aldeias.</dd>
+      <dt>Par</dt><dd>Makru, a parte rápida do mesmo cortejo.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Yankadi e Makru formam uma dança de sedução susu. A parte lenta põe moças e rapazes em duas fileiras. Um lenço pode marcar o afeto. O apito muda para Makru, e os pares dançam. Mamady Keïta descreve essa sequência no livro e no disco <em>Nankama</em>, faixa “Yankadi makru”.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>O roteiro do espetáculo anuncia só Yankadi. O Makru entra na ficha porque as fontes tratam os dois como um par.</li>
+      <li>O coletivo já filmou Yankadi e Makru na série Presença Africana.</li>
+      <li>Yankadi e Mane são ambos susu da Baixa Guiné; um é cortejo, o outro é dança das mulheres.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Keïta, Mamady. 1992. <em>Nankama</em>. Liner notes citadas em <a href="https://www.mandebala.net/references/yankadi.php">mandebala.net/references/yankadi.php</a></li>
+      <li>Billmeier e Keïta. 1999. Yankadi–Makru, povo Susu, fileiras, lenço e apito.</li>
+      <li>Keïta, Mamady. 2004. <em>Guinée: Les rythmes du Mandeng</em>, vol. 2.</li>
+      <li>Leicestershire Music. Síntese do verbete de Mamady. <a href="https://leicestershiremusichub.org/yankadi">leicestershiremusichub.org</a></li>
+      <li>Acervo do coletivo. Vídeo “Presença Africana — Yankadi” e formação com Makru.</li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 05</p>
+    <h2>Soko</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Faranah · Malinke e Komanko. Anúncio da iniciação, depois festa.</dd>
+      <dt>Povo e região</dt><dd>Komanko e Malinke; Faranah, Sankaran, Alta Guiné.</dd>
+      <dt>Ocasião</dt><dd>Dança dos bilakoro nos meses antes da circuncisão; hoje também casamentos e festas.</dd>
+      <dt>Ciclo</dt><dd>Famoudou Konaté: 24 pulsações, em dois grupos de 12.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Mamady Keïta liga Soko ao anúncio da iniciação: as crianças vão de aldeia em aldeia e, na chegada, toca-se Soko; na volta, Soli. Fadouba Oularé, de Faranah, diz que a forma difundida veio da adaptação de Bakutuna, ritmo djalonké, por volta de 1950, e que depois criou Soko Bambulan.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>Soko e Soli pertencem ao mesmo ciclo de iniciação, em momentos diferentes.</li>
+      <li>Soko e Sofa são ambos da Alta Guiné malinke; um é iniciação, o outro é cavalaria.</li>
+      <li>Há um Soko djalonké distinto, segundo Serge Blanc e o relato de Fadouba.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Mandebala. Compilação Soko / Sökö. <a href="https://www.mandebala.net/references/soko.php">mandebala.net/references/soko.php</a></li>
+      <li>Billmeier e Keïta. 1999. Anúncio da circuncisão e viagem dos bilakoro.</li>
+      <li>Keïta, Mamady. 1995. <em>Mögbälu</em>. Soko dos Komanko de Faranah.</li>
+      <li>Dupire e Imbert-Bouchard. 2008. Relato de Fadouba Oularé sobre 1950 e Bakutuna.</li>
+      <li>Djembe-Videos. Sökö, Bakutuna e Sökö Bambulan. <a href="https://djembe-videos.com/soko/">djembe-videos.com/soko</a></li>
+      <li>TonTinKan. <a href="https://tontinkan.net/wp/soko/">tontinkan.net/wp/soko</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 06</p>
+    <h2>Mane</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Baixa Guiné · Susu. Dança das mulheres, casamento e festa.</dd>
+      <dt>Grafias</dt><dd>Mane, Mané, Man, Máne.</dd>
+      <dt>Povo e região</dt><dd>Susu; costa, Baixa Guiné, Benna.</dd>
+      <dt>Família</dt><dd>Guiné Faré: em susu, mulher + dança.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Mane é dança e canto susu das mulheres, tocado em casamentos, batizados e festas. M’Bemba Bangoura diz que Mane é Guiné Faré e que, na forma tradicional, toca-se com balafon, sem sangban, dununba e kenkeni. Outras notas falam em honra às mulheres no auge da vida.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>Antes da revisão, o site tratava Mane como peça genérica de palco. As fontes permitem nomear povo, família e ocasião.</li>
+      <li>Mane e Yankadi compartilham o universo susu; não compartilham a mesma dança.</li>
+      <li>Gine Fare / Guiné Faré é a família; Yoki e Temoure aparecem como parentes, não como o ato do espetáculo.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Mandebala. Compilação Mane. <a href="https://www.mandebala.net/references/mane.php">mandebala.net/references/mane.php</a></li>
+      <li>Bangoura, M’Bemba. 2011. <em>Wamato</em>, vol. 2. Mane, Guiné Faré e balafon.</li>
+      <li>Camara, Naby. 2010. Mane como canto susu de casamento e batizado.</li>
+      <li>Djembe Gorilla. <a href="https://djembegorilla.com/library/view/mane/">djembegorilla.com</a></li>
+      <li>TonTinKan. Gine Fare e a relação com Mane. <a href="https://tontinkan.net/wp/gine-fare/">tontinkan.net/wp/gine-fare</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 07</p>
+    <h2>Maraka</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Kayes · povo Soninke. Casamento, visita e festa comunitária.</dd>
+      <dt>Nomes</dt><dd>Maraka, Marakadon, Dembafoli. Maraka é o nome bamana dos Soninke.</dd>
+      <dt>Região</dt><dd>Kayes, oeste do Mali; também Mauritânia e Senegal.</dd>
+      <dt>Instrumento</dt><dd>No casamento tradicional, tamani; em Bamako, também dois dunduns e djembes.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Sekou Camara, em entrevista com Bassidi Koné, define Maraka como povo comerciante de Kayes e a dança como peça de casamento, Tobaski, recepção de visitantes e nominação. Koné diz que não se aprende djembe sem Maraka. No estilo original, o casamento maraka pode ser só com tamani.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>É o ato mais claramente maliense do roteiro, ao lado da origem Mali da tradição Malinke anunciada pela imprensa.</li>
+      <li>Sunu, segundo Koné, vem do mesmo povo.</li>
+      <li>A versão com djembe é posterior à forma com tamani.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Damm, Robert J. 2013. “The jembe in Mali: Bassidi Kone and Maraka.” <em>Percussive Notes</em> 51(1). <a href="https://scholarsjunction.msstate.edu/coe-publications/19">scholarsjunction.msstate.edu</a></li>
+      <li>Djembe Community. “Marakadon.” Origem soninke de Kayes. <a href="https://djembecommunity.bandcamp.com/track/marakadon">bandcamp.com</a></li>
+      <li>Kälin, T. “Maraka (Marakadon, Dembafoli).” Mali, Soninke. <a href="http://www.mandenkono.ch/Dokumente/Noten/Maraka.pdf">mandenkono.ch</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 08</p>
+    <h2>Kuku</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Beyla · floresta da Guiné. Dança das mulheres, pesca e celebração.</dd>
+      <dt>Povo e região</dt><dd>Manian / Konianke; Beyla, fronteiras com Mali e Costa do Marfim.</dd>
+      <dt>Ocasião</dt><dd>Volta da pesca; hoje festas e lua cheia.</dd>
+      <dt>Instrumento</dt><dd>Antes, só djembes, um deles grave; depois, conjunto com dunun.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Mamady Keïta descreve Kuku como dança das mulheres em círculo, tocada quando elas voltavam da pesca. Em Beyla o andamento é rápido; em Odjené, mais lento. Williams analisa a gravação de Keïta só com djembes e shekere. A região não era o centro antigo do território malinke, mas foi habitada por Malinke durante séculos.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>Kuku e Mane são danças de mulheres, de povos e regiões diferentes.</li>
+      <li>Kuku e Djole tornam-se ritmos de festa e de lua cheia depois de saírem do uso mais restrito.</li>
+      <li>O coletivo tem videoaula de Kuku no acervo de ritmos do oeste africano.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Billmeier e Keïta. 1999. Kuku, pesca, círculo, Beyla e Odjené. Via Leicestershire Music: <a href="https://leicestershiremusichub.org/kuku">leicestershiremusichub.org/kuku</a></li>
+      <li>Williams, B. Michael. “Mamady Keita’s Kuku.” <em>Percussive Notes</em>. <a href="https://bmichaelwilliams.com/wp-content/uploads/2013/02/PNMamadyKeitaKuku.pdf">PDF</a></li>
+      <li>Mattioli, Paulo. <em>Anyone Can Play Djembe</em>. Manian / Konianke, Beyla e Nzerekore.</li>
+      <li>Djembe Gorilla. <a href="https://djembegorilla.com/library/view/kuku/">djembegorilla.com</a></li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 09</p>
+    <h2>Konowulen</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Hamanah · família Dununba. Homenagem a um grande dançarino.</dd>
+      <dt>Família</dt><dd>Dununba, a dança dos homens fortes.</dd>
+      <dt>Região</dt><dd>Hamanah, cantão de Kouroussa, Alta Guiné.</dd>
+      <dt>Pares</dt><dd>Konowulen 1 e Konowulen 2, este também chamado Dji.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>As notas de Hamanah dizem que Konowulen 1 é dedicado a um homem rico e forte, e que o canto lembra a mãe: “é graças à tua mãe que és o que és.” Djembe-Videos acrescenta o apelido do dançarino do colar vermelho. R. Clark resume: o ritmo tira o nome de um homem poderoso, cujo nome o griot disse que ficaria na história.</p>
+    <h3>Divergência do nome</h3>
+    <p><em>Wulen</em> é vermelho. <em>Könö</em> pode ser pássaro, e também há a leitura “colar” na linhagem de Hamanah. Por isso o site registra as duas leituras, sem escolher uma como única. A tradução “pássaro vermelho” circula entre estudantes; a dedicatória a um dançarino é a que as notas de Hamanah sustentam com mais precisão.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>Konowulen é o único ato do roteiro explicitamente da família Dununba.</li>
+      <li>Kono e Konowulen compartilham a sílaba e a possível imagem do pássaro; não são a mesma peça.</li>
+      <li>O coletivo já filmou Konowulen na série Presença Africana.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Djembe-Videos. Konowulen, colar vermelho, Dununba, Dji. <a href="https://djembe-videos.com/konowulen/">djembe-videos.com/konowulen</a></li>
+      <li>Djembe-Videos. Dji / Konowulen 2. <a href="https://djembe-videos.com/dji/">djembe-videos.com/dji</a></li>
+      <li>Notas de Hamanah, Mamady Keïta, reproduzidas por Reynders-Bonhagen. <a href="http://www.reynders-bonhagen.nl/ritme/dunumba_dununba_dounumba_.html">reynders-bonhagen.nl</a></li>
+      <li>Clark, R. 1999. “Cultural Context for Djembé Rhythms.” Kononwulen I e II.</li>
+      <li>Paul Nas / BOX. Könöwoulen I e II como ritmos de Dununba.</li>
+      <li>Acervo do coletivo. Vídeo “Presença Africana — Konowulen”.</li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Ato 10</p>
+    <h2>Djole</h2>
+    <dl class="meta">
+      <dt>No site</dt><dd>Serra Leoa e fronteira · povo Temne. Máscara feminina, festa e encerramento.</dd>
+      <dt>Grafias</dt><dd>Djole, Djolé, Jole, Yole.</dd>
+      <dt>Povo e região</dt><dd>Temne; Serra Leoa, perto da fronteira com a Guiné.</dd>
+      <dt>Instrumento</dt><dd>Siko, tambor de moldura quadrada; depois djembe e dunun.</dd>
+    </dl>
+    <h3>O que as fontes sustentam</h3>
+    <p>Djole era dança de máscara: a máscara representa uma mulher e era vestida por um homem. A festa reunia aldeias para a colheita, o fim do Ramadã ou um casamento. Levado a Conacri, tornou-se ritmo de celebração e foi adaptado ao djembe. Mamady Keïta registra um canto em malinke e susu, com muitas onomatopeias, e cita o siko na letra.</p>
+    <h3>Relações</h3>
+    <ul>
+      <li>Fecha o roteiro publicado pela imprensa.</li>
+      <li>Como Sinte, Yankadi e Mane, vem de um povo da costa ou da fronteira, não do núcleo malinke da Alta Guiné.</li>
+      <li>O coletivo já filmou Djole na série Presença Africana.</li>
+      <li>A passagem siko → djembe é o exemplo mais claro, no roteiro, de ritmo vizinho adotado pelo repertório de palco guineense.</li>
+    </ul>
+    <h3>Referências</h3>
+    <ul class="refs">
+      <li>Mandebala. Compilação Jole / Djole. <a href="https://www.mandebala.net/references/jole.php">mandebala.net/references/jole.php</a></li>
+      <li>Keïta, Mamady. 1989. <em>Wassolon</em>. Ritmo temne, siko, versão para djembe.</li>
+      <li>Billmeier e Keïta. 1999. Máscara feminina, festa, siko.</li>
+      <li>Keïta, Mamady. 2004. <em>Sila Laka</em>. Canto e popularidade em Conacri.</li>
+      <li>Arafan Touré. Djole importado por pescadores da Serra Leoa. <a href="https://www.arafantoure.nl/wp-content/files/2017/06/ENGLISH.pdf">PDF</a></li>
+      <li>Acervo do coletivo. Vídeo “Presença Africana — Djole”.</li>
+    </ul>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Fecho</p>
+    <h2>O que o roteiro faz com essas origens</h2>
+    <p>A imprensa chama os dez atos de ritmos mandinga e apresenta a tradição Malinke do Mali. As fichas mostram um quadro mais largo: o roteiro começa e passa por peças malinke da Alta Guiné, atravessa a costa — Nalu, Susu, Temne —, entra no Mali soninke e na floresta manian, e termina com uma máscara da Serra Leoa já adaptada ao djembe.</p>
+    <p>Essa mistura não contradiz o nome Mandén. Ela mostra o encontro que o próprio título do espetáculo anuncia: povos, instrumentos e repertórios que viajaram, foram para o palco e chegaram a Olinda.</p>
+
+    <h3>Peças citadas nas fichas e que não são atos</h3>
+    <table>
+      <thead>
+        <tr><th>Peça</th><th>Relação com o roteiro</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Makru</td><td>Segunda parte de Yankadi.</td></tr>
+        <tr><td>Soli</td><td>Outra etapa do ciclo de iniciação ligado a Soko.</td></tr>
+        <tr><td>Bakutuna</td><td>Base djalonké da forma difundida de Soko.</td></tr>
+        <tr><td>Guiné Faré</td><td>Família de Mane.</td></tr>
+        <tr><td>Sunu</td><td>Outro ritmo atribuído ao povo Maraka / Soninke.</td></tr>
+        <tr><td>Dji / Konowulen 2</td><td>Segunda homenagem ao mesmo dançarino.</td></tr>
+        <tr><td>Könönari</td><td>Peça vizinha de Kono pela imagem do pássaro.</td></tr>
+        <tr><td>Moribayassa</td><td>Dança destacada pela imprensa do espetáculo; não é um dos dez atos.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Moribayassa, citada pela imprensa</h3>
+    <p>As matérias da estreia dizem que a dança Moribayassa teria destaque. Mamady Keïta e as notas de Paul Nas descrevem-na como dança, em geral de mulher, depois de uma provação vencida: a pessoa veste trapos, atravessa a aldeia e deixa as roupas para trás. Ela não entra na lista dos dez ritmos do roteiro.</p>
+    <ul class="refs">
+      <li>Paul Nas. “Moribayassa.” <a href="https://www.paulnas.nl/wap/pdfen/Moribayassa%20en.pdf">paulnas.nl</a></li>
+      <li>Djembe-Videos. <a href="https://djembe-videos.com/moribayassa/">djembe-videos.com/moribayassa</a></li>
+    </ul>
+
+    <p class="small">Documento preparado para estudo interno do coletivo, a partir das fontes consultadas na revisão dos textos do site. Quando uma origem não pôde ser confirmada, a ficha diz isso.</p>
+  </section>
+</body>
+</html>

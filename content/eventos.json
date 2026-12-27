@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "aulas-regulares-2026",
+    "title": "Aulas de dança e percussão",
+    "date": "2026-11-15",
+    "endDate": "",
+    "place": "Recife e Olinda",
+    "type": "Aula",
+    "status": "inscricoes",
+    "summary": "Encontros regulares de corpo e tambor, no espírito das formações Mandén: escuta, métrica e tradição Malinke.",
+    "body": "As aulas acompanham o ciclo de estudos do coletivo. Confirme horários pelo Instagram @danzafrica. Pessoas negras e de origem periférica podem solicitar apoio de transporte nas vivências anunciadas com essa política."
+  },
+  {
+    "slug": "oficinas-muafro-2026",
+    "title": "Vivências no Muafro Recife",
+    "date": "2026-12-06",
+    "endDate": "",
+    "place": "Muafro — Rua Mariz e Barros, 328, Recife Antigo",
+    "type": "Oficina",
+    "status": "em-breve",
+    "summary": "Percussão (djembe e dunun) e dança do oeste africano no Museu de Artes Afro-Brasil Rolando Toro.",
+    "body": "As formações no Muafro unem prática de tambor e dança à imersão no acervo afro-brasileiro do museu. Novas datas são divulgadas nas redes do coletivo."
+  },
+  {
+    "slug": "aula-show-monsenhor-2025",
+    "title": "Aula-show · Escola Monsenhor Manuel",
+    "date": "2025-11-29",
+    "endDate": "",
+    "place": "Escola municipal Monsenhor Manuel Leonardo de Barros Barreto",
+    "type": "Aula-show",
+    "status": "realizado",
+    "summary": "Apresentação pedagógica do coletivo com estudantes, em 29 de novembro de 2025.",
+    "body": "Aula-show registrada no release do coletivo, unindo mediação cultural e performance."
+  },
+  {
+    "slug": "oficina-ogunja-2025",
+    "title": "Oficina de dança afro · Omô Nilê Ogunjá",
+    "date": "2025-11-21",
+    "endDate": "",
+    "place": "Sede do Afoxé Omô Nilê Ogunjá",
+    "type": "Oficina",
+    "status": "realizado",
+    "summary": "Oficina de dança afro com Erick Djembe, em parceria com o território do afoxé.",
+    "body": "Realizada em 21 de novembro de 2025, conforme release do DanzÁfrica Mandén."
+  },
+  {
+    "slug": "uma-historia-de-encontros-olinda",
+    "title": "Espetáculo Uma História de Encontros",
+    "date": "2025-08-08",
+    "endDate": "",
+    "place": "Teatro Fernando Santa Cruz — Mercado Eufrásio Barbosa, Varadouro, Olinda",
+    "type": "Espetáculo",
+    "status": "realizado",
+    "summary": "Estreia gratuita, com incentivo PNAB / MinC e Governo de Pernambuco. Dez atos, dez ritmos mandingas.",
+    "body": "O show-espetáculo apresentou e celebrou a tradição Malinke em dez atos: Sofa, Sinte, Kono, Yankadi, Soko, Mane, Maraka, Kuku, Konowulen e Djole."
+  },
+  {
+    "slug": "oficinas-muafro-set-2025",
+    "title": "Oficinas gratuitas de dança e percussão",
+    "date": "2025-09-13",
+    "endDate": "",
+    "place": "Muafro Recife",
+    "type": "Oficina",
+    "status": "realizado",
+    "summary": "Percussão pela manhã e dança à tarde, em continuidade ao espetáculo de Olinda.",
+    "body": "Vivências formativas abertas ao público, parceria com o Museu de Artes Afro-Brasil Rolando Toro no Recife Antigo."
+  }
+]

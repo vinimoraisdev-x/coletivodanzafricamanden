@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Release artístico · DanzÁfrica Mandén</title>
+  <style>
+    @font-face {
+      font-family: "Miskan";
+      src: url("fonts/Miskan.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Light.otf") format("opentype");
+      font-weight: 300;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Regular.otf") format("opentype");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Medium.otf") format("opentype");
+      font-weight: 500;
+    }
+    @font-face {
+      font-family: "Made Tommy";
+      src: url("fonts/MadeTommy-Bold.otf") format("opentype");
+      font-weight: 700;
+    }
+
+    :root {
+      --indigo: #3b0600;
+      --sand: #fff8f1;
+      --sand-deep: #f6e4cf;
+      --ink: #1a0c08;
+      --muted: #5c463c;
+      --gold: #d36000;
+      --gold-soft: #ffaa00;
+      --clay: #ff5400;
+      --line: rgba(211, 96, 0, 0.4);
+      --black: #040303;
+      --green: #00a234;
+    }
+
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Made Tommy", "Segoe UI", sans-serif;
+      font-weight: 400;
+      color: var(--ink);
+      background: #3b0600;
+      line-height: 1.45;
+    }
+    img { max-width: 100%; }
+    h1, h2, h3 { font-family: "Miskan", Georgia, serif; font-weight: 400; margin: 0; }
+    p { margin: 0 0 3.2mm; }
+    a { color: inherit; }
+
+    .kicker {
+      font-size: 8pt;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 2mm;
+    }
+
+    .cover {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 28px auto;
+      background: var(--black);
+      color: #fff8f1;
+      overflow: hidden;
+      break-after: page;
+      page-break-after: always;
+    }
+    .cover-pattern {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .palette-rail {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 16mm;
+      display: flex;
+    }
+    .palette-rail span { flex: 1; }
+    .palette-rail span:nth-child(1) { background: #3b0600; }
+    .palette-rail span:nth-child(2) { background: #040303; }
+    .palette-rail span:nth-child(3) { background: #d36000; }
+    .palette-rail span:nth-child(4) { background: #040303; }
+    .palette-rail span:nth-child(5) { background: #ffaa00; }
+    .palette-rail span:nth-child(6) { background: #040303; }
+    .palette-rail span:nth-child(7) { background: #ff5400; }
+    .palette-rail span:nth-child(8) { background: #040303; }
+    .palette-rail span:nth-child(9) { background: #00a234; }
+    .cover-num {
+      position: absolute;
+      right: 8mm;
+      bottom: 7mm;
+      margin: 0;
+      font-size: 9pt;
+      letter-spacing: 0.16em;
+      color: #ffaa00;
+    }
+    .toc { break-after: page; page-break-after: always; }
+    .toc ol { list-style: none; margin: 4mm 0 0; padding: 0; }
+    .toc > ol > li { border-top: 1px solid var(--line); padding: 3.2mm 0 2mm; }
+    .toc a { color: #3b0600; text-decoration: none; border-bottom: 0.6pt solid #d36000; }
+    .toc > ol > li > a { font-family: "Miskan", Georgia, serif; font-size: 16pt; border-bottom: none; }
+    .toc > ol > li > a::before { content: counter(toc) "   "; color: #d36000; font-family: "Made Tommy", sans-serif; font-size: 10pt; letter-spacing: 0.08em; }
+    .toc > ol { counter-reset: toc; }
+    .toc > ol > li { counter-increment: toc; }
+    .toc ol ol { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 8mm; margin: 3mm 0 1mm 10mm; }
+    .toc ol ol a { font-size: 10.5pt; }
+    .toc a em { font-style: normal; font-family: "Made Tommy", sans-serif; font-size: 9pt; color: #d36000; margin-left: 1.5mm; }
+    .cast a { color: inherit; text-decoration: none; display: block; }
+    #coletivo { break-before: page; page-break-before: always; }
+    .nomes {
+      margin-top: 6mm;
+      font-family: "Miskan", Georgia, serif;
+      font-size: 15pt;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .nomes b { font-weight: 400; }
+    .nomes b:nth-of-type(1) { color: #d36000; }
+    .nomes b:nth-of-type(2) { color: #ff5400; }
+    .nomes b:nth-of-type(3) { color: #3b0600; }
+    .nomes b:nth-of-type(4) { color: #00a234; }
+    .cover-inner {
+      position: relative;
+      height: 100%;
+      padding: 18mm 16mm 14mm 22mm;
+      display: flex;
+      flex-direction: column;
+    }
+    .cover img.logo {
+      width: 38mm;
+      height: auto;
+      margin-bottom: 12mm;
+    }
+    .cover h1 {
+      font-size: 54pt;
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+      max-width: 150mm;
+    }
+    .cover h1 span { display: block; }
+    .cover h1 { color: #ffaa00; }
+    .cover .kicker { color: #ff5400; }
+    .cover .rule {
+      width: 42mm;
+      height: 4px;
+      background: linear-gradient(90deg, #d36000, #ffaa00, #ff5400, #00a234);
+      margin: 7mm 0 6mm;
+    }
+    .cover .lede {
+      font-size: 14pt;
+      font-weight: 300;
+      line-height: 1.35;
+      max-width: 120mm;
+      color: #f3eadc;
+    }
+    .cover .place {
+      margin-top: 4mm;
+      font-size: 10pt;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+    .cover-foot {
+      margin-top: auto;
+    }
+    .cover-foot .quote {
+      font-family: "Miskan", Georgia, serif;
+      font-size: 16pt;
+      line-height: 1.25;
+      max-width: 130mm;
+      margin-bottom: 8mm;
+    }
+    .acts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2mm 4mm;
+      margin-bottom: 7mm;
+      font-size: 8pt;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #ffaa00;
+    }
+    .cover .quote { color: #fff8f1; }
+    .cover-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm 8mm;
+      border-top: 3px solid #ff5400;
+      padding-top: 5mm;
+      font-size: 9.5pt;
+      font-weight: 300;
+      color: #f6f1e8;
+    }
+    .cover-meta strong {
+      display: block;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 7.5pt;
+      color: var(--gold-soft);
+      margin-bottom: 1mm;
+    }
+
+    .doc {
+      width: 210mm;
+      margin: 0 auto 28px;
+      background: var(--sand);
+      padding: 14mm 14mm 16mm;
+    }
+
+    h2 {
+      font-size: 26pt;
+      line-height: 1.05;
+      color: var(--indigo);
+      margin: 0 0 4mm;
+    }
+    h2::after, h3::after {
+      content: "";
+      display: block;
+      width: 42mm;
+      height: 3px;
+      margin-top: 2.5mm;
+      background: linear-gradient(90deg, #3b0600 0 18%, #d36000 18% 42%, #ffaa00 42% 64%, #ff5400 64% 84%, #00a234 84% 100%);
+    }
+    h3 {
+      font-size: 16pt;
+      color: var(--indigo);
+      line-height: 1.15;
+    }
+    .lead {
+      font-size: 12.5pt;
+      font-weight: 300;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .prose { font-size: 10.6pt; line-height: 1.5; }
+    .prose strong { font-weight: 500; }
+
+    .cast-intro { break-before: page; page-break-before: always; }
+    .cast {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4mm 3mm;
+      margin-top: 5mm;
+    }
+    .cast figure { margin: 0; border-top: 3px solid #d36000; padding-top: 1.5mm; }
+    .cast figure:nth-child(5n+2) { border-top-color: #ffaa00; }
+    .cast figure:nth-child(5n+3) { border-top-color: #ff5400; }
+    .cast figure:nth-child(5n+4) { border-top-color: #00a234; }
+    .cast figure:nth-child(5n+5) { border-top-color: #3b0600; }
+    .cast img, .cast .monogram {
+      width: 100%;
+      height: 42mm;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      background: var(--indigo);
+    }
+    .cast figcaption {
+      margin-top: 1.6mm;
+      font-size: 8pt;
+      line-height: 1.25;
+    }
+    .cast figcaption b {
+      display: block;
+      width: fit-content;
+      font-weight: 500;
+      color: var(--indigo);
+      border-bottom: 0.7pt solid #d36000;
+    }
+    .cast figcaption span { color: var(--muted); }
+    .monogram {
+      display: flex;
+      align-items: flex-end;
+      padding: 3mm;
+      color: var(--gold-soft);
+      font-family: "Miskan", Georgia, serif;
+      font-size: 18pt;
+      background:
+        linear-gradient(160deg, rgba(255, 170, 0, 0.35), transparent 50%),
+        #3b0600;
+    }
+
+    .person {
+      break-before: page;
+      page-break-before: always;
+      display: grid;
+      grid-template-columns: 72mm 1fr;
+      column-gap: 7mm;
+      align-items: start;
+    }
+    .person > .kicker { grid-column: 1 / -1; }
+    .person-top { display: contents; }
+    .person-top img {
+      grid-column: 1;
+      grid-row: 2 / 4;
+      width: 72mm;
+      height: 92mm;
+      object-fit: cover;
+      object-position: center 28%;
+      display: block;
+    }
+    .person-top > div:not(.monogram) { grid-column: 2; grid-row: 2; }
+    .person-top > .monogram { grid-column: 1; grid-row: 2 / 4; width: 72mm; height: 92mm; font-size: 32pt; }
+    .person > .prose { grid-column: 2; grid-row: 3; }
+    .person .role {
+      color: var(--clay);
+      font-size: 10pt;
+      margin: 2mm 0 0;
+    }
+    .person .prose { font-size: 10.2pt; }
+    .person h2 { font-size: 28pt; }
+
+    .duo { break-before: page; page-break-before: always; }
+    .card {
+      display: grid;
+      grid-template-columns: 48mm 1fr;
+      gap: 5mm;
+      margin: 0 0 7mm;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .card img, .card .monogram {
+      width: 48mm;
+      height: 62mm;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+    }
+    .card .role { color: var(--clay); font-size: 9pt; margin: 1mm 0 2mm; }
+    .card .prose { font-size: 9.4pt; line-height: 1.42; }
+    .card .prose p:last-child { margin-bottom: 0; }
+
+    .works { break-before: page; page-break-before: always; }
+    .year {
+      margin: 0 0 6mm;
+    }
+    .year-mark {
+      display: flex;
+      align-items: baseline;
+      gap: 4mm;
+      margin: 7mm 0 4mm;
+      padding-bottom: 2mm;
+      position: relative;
+    }
+    .year-mark::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #3b0600 0 16%, #040303 16% 28%, #d36000 28% 46%, #ffaa00 46% 64%, #ff5400 64% 82%, #00a234 82% 100%);
+    }
+    .year-mark:first-child { margin-top: 2mm; }
+    .year-mark strong {
+      font-family: "Miskan", Georgia, serif;
+      font-size: 22pt;
+      font-weight: 400;
+      color: var(--indigo);
+    }
+    .year-mark span {
+      font-size: 9pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4mm;
+      margin-bottom: 2mm;
+    }
+    .gallery figure { margin: 0; break-inside: avoid; page-break-inside: avoid; }
+    .gallery .wide { grid-column: 1 / -1; }
+    .gallery img {
+      width: 100%;
+      display: block;
+      background: var(--sand-deep);
+    }
+    .gallery img.photo { height: 62mm; object-fit: cover; object-position: center; }
+    .gallery img.poster { height: 78mm; object-fit: contain; }
+    .gallery .wide img.poster { height: 128mm; }
+    .gallery .wide img.photo { height: 88mm; }
+    figcaption {
+      margin-top: 1.4mm;
+      font-size: 8pt;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+
+    .close { break-before: page; page-break-before: always; }
+    .sheet-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 6mm;
+    }
+    .sheet-list li {
+      display: grid;
+      grid-template-columns: 58mm 1fr;
+      gap: 4mm;
+      padding: 2.2mm 0;
+      border-top: 1px solid var(--line);
+      font-size: 10.5pt;
+    }
+    .sheet-list li span { color: var(--muted); letter-spacing: 0.04em; }
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8mm;
+      margin-top: 4mm;
+    }
+    .panel {
+      background: #3b0600;
+      color: #fff8f1;
+      padding: 7mm;
+    }
+    .two .panel:last-child { background: #040303; border-top: 4px solid #00a234; }
+    .panel .kicker { color: #ffaa00; }
+    .panel a { color: #ffaa00; text-decoration: none; }
+    .panel p { font-size: 11pt; font-weight: 300; }
+    .note {
+      font-size: 8.5pt;
+      color: var(--muted);
+      margin-top: 6mm;
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm 13mm 16mm;
+      @bottom-left {
+        content: "DanzÁfrica Mandén";
+        font-family: "Made Tommy", "Segoe UI", sans-serif;
+        font-size: 8pt;
+        letter-spacing: 0.08em;
+        color: #5c463c;
+      }
+      @bottom-right {
+        content: counter(page);
+        font-family: "Made Tommy", "Segoe UI", sans-serif;
+        font-size: 9pt;
+        color: #3b0600;
+      }
+    }
+    @page:first {
+      margin: 0;
+      @bottom-left { content: none; }
+      @bottom-right { content: none; }
+    }
+    @media print {
+      body { background: white; }
+      .cover { margin: 0; box-shadow: none; }
+      .doc {
+        width: auto;
+        margin: 0;
+        padding: 0;
+        background: white;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="cover">
+    <svg class="cover-pattern" viewBox="0 0 210 297" aria-hidden="true">
+      <circle cx="228" cy="18" r="58" fill="none" stroke="#ffaa00" stroke-width="2.6" opacity="0.55"/>
+      <path d="M186 108 v64" fill="none" stroke="#ff5400" stroke-width="4" stroke-linecap="square" opacity="0.7"/>
+      <path d="M198 124 v36" fill="none" stroke="#00a234" stroke-width="4" stroke-linecap="square" opacity="0.75"/>
+      <path d="M92 292 A86 86 0 0 1 214 188" fill="none" stroke="#ffaa00" stroke-width="2.8" opacity="0.42"/>
+    </svg>
+    <div class="palette-rail" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="cover-inner">
+      <p class="kicker">Release artístico · 2026</p>
+      <img class="logo" src="fotos/logo-branco.png" alt="DanzÁfrica Mandén" />
+      <h1>DanzÁfrica <span>Mandén</span></h1>
+      <div class="rule"></div>
+      <p class="lede">Dança, percussão e canto do oeste africano. Tradição malinké em Recife e Olinda.</p>
+      <p class="place">Coletivo · Pernambuco</p>
+      <div class="cover-foot">
+        <p class="quote">O corpo dança, o tambor chama e a ancestralidade pulsa.</p>
+        <div class="acts">
+          <span>Estudo</span><span>Pesquisa</span><span>Formação</span><span>Oficina</span>
+          <span>Apresentação</span><span>Dança</span><span>Percussão</span><span>Canto</span>
+        </div>
+        <div class="cover-meta">
+          <p><strong>Contato</strong>(81) 99591-6267<br />(81) 98286-8113</p>
+          <p><strong>Correio e rede</strong>coletivodanzafricamanden@gmail.com<br />instagram.com/danzafrica</p>
+        </div>
+      </div>
+      <p class="cover-num">01</p>
+    </div>
+  </header>
+
+  <main class="doc">
+    <nav class="toc" id="sumario" aria-label="Sumário">
+      <p class="kicker">Neste release</p>
+      <h2>Sumário</h2>
+      <ol>
+        <li>
+          <a href="#coletivo">O coletivo <em>3</em></a>
+        </li>
+        <li>
+          <a href="#integrantes">Integrantes <em>4</em></a>
+          <ol>
+            <li><a href="#juliana">Juliana Zacarias <em>5</em></a></li>
+            <li><a href="#isaac">Isaac Souza <em>6</em></a></li>
+            <li><a href="#tito">Tito Farias <em>7</em></a></li>
+            <li><a href="#vinicius">Vinicius Morais <em>8</em></a></li>
+            <li><a href="#bruno">Bruno Victor <em>9</em></a></li>
+            <li><a href="#darana">Darana Costa <em>10</em></a></li>
+            <li><a href="#ewelinny">Ewelinny Correia <em>11</em></a></li>
+            <li><a href="#obaile">Obailê Santana <em>12</em></a></li>
+            <li><a href="#odara">Maria Odara Canuto <em>13</em></a></li>
+            <li><a href="#guilherme">Guilherme Cavalcanti <em>14</em></a></li>
+          </ol>
+        </li>
+        <li><a href="#trabalhos">Nossos trabalhos <em>15</em></a></li>
+        <li><a href="#ficha">Ficha técnica <em>28</em></a></li>
+      </ol>
+    </nav>
+
+    <section id="coletivo">
+      <p class="kicker">O coletivo</p>
+      <h2>Saberes malinkés, corpo em Pernambuco</h2>
+      <div class="prose">
+        <p>O Coletivo DanzÁfrica Mandén surge enquanto projeto em 2014, por meio da promoção da dança, da percussão e do canto africano. Em 2017 junta-se ao grupo de percussionistas atuantes desde 2003 na percussão africana na cidade de Olinda. Com o intuito de compartilhar a cultura mandingue da África Ocidental com a comunidade de Olinda e da região, em 2019 o coletivo se configura a partir da formalização e da criação de sua microempresa. Reúne percussionistas e dançarinas estudantes da cultura africana.</p>
+        <p>Os instrumentos kenkeni, sangban e dununba são as bases principais para que os djembês formem a orquestra. O grupo vem se firmando em Pernambuco por estudar e promover a prática dos conhecimentos da percussão e da dança mandingue. Desenvolve oficinas de percussão e dança africana mandén em Recife e Olinda e se apresenta em eventos, festivais e shows em Olinda, Recife e outras regiões.</p>
+        <p>O coletivo é formado por dez integrantes. Na dança: Juliana Zacarias, Darana Costa, Ewelinny Correia, Obailê Santana e Maria Odara Canuto. Na percussão: Isaac Souza, Tito Farias, Vinicius Morais, Bruno Victor e Guilherme Cavalcanti. A pesquisa é de Juliana Zacarias. A idealização e a instrução são de Juliana Zacarias, Vinicius Morais, Tito Farias, Isaac Souza e Bruno Victor.</p>
+        <p>O coletivo se apresenta a partir do entendimento do corpo enquanto ancestralidade, identidade e autonomia, transportando como base os conhecimentos artísticos-culturais descendentes dos povos malinkés, pertencentes ao oeste africano, vindos do antigo Império do Mali. Essa mediação transcultural considera os diferentes contextos, ações e projeções culturais que se apresentam como expressões amefricanas. Para isso, faz-se indispensável a relação entre o corpo e a extensão histórica, com discussões e movimentos que aproximam os sujeitos da dança, da percussão e do canto africano.</p>
+      </div>
+      <p class="nomes"><b>Kenkeni</b>, <b>sangban</b> e <b>dununba</b> sustentam a orquestra dos <b>djembês</b>.</p>
+    </section>
+
+    <section class="cast-intro" id="integrantes">
+      <p class="kicker">Dez integrantes</p>
+      <h2>Quem faz o Mandén</h2>
+      <p class="lead">Os dez integrantes do coletivo, na dança e na percussão.</p>
+      <div class="cast">
+        <figure><a href="#juliana"><img src="fotos/juliana.jpg" alt="Juliana Zacarias" style="object-position:center 40%" /><figcaption><b>Juliana Zacarias</b><span>Pesquisa, dança e instrução</span></figcaption></a></figure>
+        <figure><a href="#darana"><img src="fotos/darana.jpg" alt="Darana Costa" style="object-position:center 30%" /><figcaption><b>Darana Costa</b><span>Dança</span></figcaption></a></figure>
+        <figure><a href="#ewelinny"><img src="fotos/ewelinny.jpg" alt="Ewelinny Correia" style="object-position:center 20%" /><figcaption><b>Ewelinny Correia</b><span>Dança</span></figcaption></a></figure>
+        <figure><a href="#obaile"><img src="fotos/obaile.jpg" alt="Obailê Santana" /><figcaption><b>Obailê Santana</b><span>Dança</span></figcaption></a></figure>
+        <figure><a href="#odara"><div class="monogram">MO</div><figcaption><b>Maria Odara Canuto</b><span>Dança e monitoria</span></figcaption></a></figure>
+        <figure><a href="#isaac"><img src="fotos/isaac.jpg" alt="Isaac Souza" style="object-position:center 35%" /><figcaption><b>Isaac Souza</b><span>Idealização e instrução</span></figcaption></a></figure>
+        <figure><a href="#tito"><img src="fotos/tito.jpg" alt="Tito Farias" style="object-position:center 40%" /><figcaption><b>Tito Farias</b><span>Idealização e instrução</span></figcaption></a></figure>
+        <figure><a href="#vinicius"><img src="fotos/vini.jpg" alt="Vinicius Morais" style="object-position:center 45%" /><figcaption><b>Vinicius Morais</b><span>Idealização e instrução</span></figcaption></a></figure>
+        <figure><a href="#bruno"><img src="fotos/bruno.jpg" alt="Bruno Victor" style="object-position:center 20%" /><figcaption><b>Bruno Victor</b><span>Idealização e instrução</span></figcaption></a></figure>
+        <figure><a href="#guilherme"><img src="fotos/guilherme.jpg" alt="Guilherme Cavalcanti" style="object-position:center 15%" /><figcaption><b>Guilherme Cavalcanti</b><span>Percussão</span></figcaption></a></figure>
+      </div>
+    </section>
+
+    <article class="person" id="juliana">
+      <p class="kicker">01 · Dança</p>
+      <div class="person-top">
+        <img src="fotos/juliana.jpg" alt="Juliana Zacarias em apresentação do coletivo" />
+        <div>
+          <h2>Juliana Zacarias</h2>
+          <p class="role">Pesquisa, idealização, instrução e dança</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Juliana Zacarias é dançarina, mediadora cultural, professora e precursora do coletivo DanzÁfrica Mandén. Nascida em São Paulo, estuda os ritmos e a história político-cultural do oeste da África e trabalha com a temática há 13 anos.</p>
+        <p>Aprendeu a cultura da música com o pai, que era músico, e iniciou a prática das artes no teatro em 2012, na cidade de Foz do Iguaçu, onde completou a primeira graduação em Mediação Cultural, Artes e Letras. Em 2013 começa aulas de atabaque, torna-se integrante do maracatu Alvorada Nova e participa de apresentações na fronteira Brasil, Argentina e Paraguai. No mesmo ano inicia os estudos e a prática da teoria e da dança do oeste da África, com mestras e mestres guineanos, em cursos, vivências e workshops.</p>
+        <p>Desde 2017 desenvolve, sem interrupção, a difusão dessa cultura junto ao coletivo, em Pernambuco. É graduanda em Dança-Licenciatura, no 8º período, e mestranda no Programa de Pós-Graduação em Antropologia (2024). Levou a pesquisa a projetos de extensão: em 2020, contemplada no Edital de Criação, Fruição e Difusão LAB PE, na Lei Federal nº 14.017/2020 e na Lei Estadual nº 17.057/2020; e, em 2022, o “Curso de Teoria e Prática dos Ritmos do Oeste da África”, aprovado no Programa de Estímulo à Cultura (PEC) da Diretoria de Cultura da Proex, na chamada 03/2021 de Bolsas de Incentivo à Criação Cultural (BICC). Também realizou “Feito de Dança e Música”, nas disciplinas Danças Tradicionais do Nordeste 1 e 2, como mediadora de dança, história e geografia do oeste africano. Em 2023 recebeu o 1º Prêmio Pretas Potências, na categoria Artes Cênicas / Bastidores.</p>
+        <p>Assina a pesquisa do coletivo e divide a idealização e a instrução com Vinicius Morais, Tito Farias, Isaac Souza e Bruno Victor.</p>
+      </div>
+    </article>
+
+    <article class="person" id="isaac">
+      <p class="kicker">02 · Percussão</p>
+      <div class="person-top">
+        <img src="fotos/isaac.jpg" alt="Isaac Souza na percussão" style="object-position:center 40%" />
+        <div>
+          <h2>Isaac Souza</h2>
+          <p class="role">Idealização, instrução e percussão</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Isaac Souza é músico, percussionista e arte-educador. Nascido em Recife, cresceu no bairro de Brasília Teimosa, onde teve a primeira experiência com a música aos 5 anos, no Maracatu Nação Erê, onde permaneceu até os 8. Lá tocou com artistas como Naná Vasconcelos. Mesmo com pouca idade, aquele tempo bastou para ele entender a profissão que queria seguir.</p>
+        <p>Aos 9 anos iniciou o curso de percussão no Movimento Pró-Criança e concluiu a formação aos 18. Participou da Orquestra do Movimento Pró-Criança, do Maracatu Andarilho e do coral do movimento, com o qual gravou um CD. Integra a formação fixa do SaGrama. No grupo, participou da percussão do CD lançado em 2022, em parceria com Gonzaga Leal, <em>Na Trilha de Uma Missão</em>, pesquisa sobre a obra de Mário de Andrade. Entre 2014 e 2016 fez parte da banda de Nonô Germano, um dos nomes do frevo em Pernambuco, filho do cantor e compositor Claudionor Germano.</p>
+        <p>Na cultura popular, traz experiências com o coco de roda. É um dos líderes do Coco da Resistência, onde divide vocais e rege a percussão, cruzando vertentes do coco de roda de Pernambuco. Participou da criação dos arranjos do CD <em>Cultura Resiste</em>, lançado em 2018. Com Edmilson do Coco, é zabumbeiro e fez parte da produção musical do primeiro CD do grupo, <em>Eu Sou Verdadeiro</em>, lançado em abril de 2022. Integrou a última formação da banda de Aurinha do Coco, mestra do coco de roda e voz da cultura pernambucana, falecida em 2022. No Encantaria, grupo vocal feminino, integra a percussão e participou do EP <em>Meu Canto É Forte</em>, de 2020.</p>
+        <p>Uma das pesquisas centrais são os ritmos do oeste do continente africano, também denominados malinké. É idealizador, instrutor e percussionista do DanzÁfrica Mandén.</p>
+      </div>
+    </article>
+
+    <article class="person" id="tito">
+      <p class="kicker">03 · Percussão</p>
+      <div class="person-top">
+        <img src="fotos/tito.jpg" alt="Tito Farias com o coletivo" style="object-position:center 35%" />
+        <div>
+          <h2>Tito Farias</h2>
+          <p class="role">Idealização, instrução e percussão</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Tito Farias é músico e percussionista, natural de Recife. O primeiro contato com a música foi em casa, ouvindo os pais. O caminho da percussão se abriu no encontro com a capoeira.</p>
+        <p>Participou de oficinas de ritmos regionais e africanos, entre elas dunduns e djembês em Olinda, Afro Batida 1.0 e 2.0, e confecção de instrumentos no NUFAC. Pesquisador da cultura regional e africana, esteve em festivais e encontros como o Festival Tambor Caboatã e a 1ª edição de Terra e Tinta. Realizou trabalhos com a Aparte Percussiva, as Casas Populares da BR-232, Nando Cordel e Alfazema Sessions, e desenvolve trabalhos com Tambor da Terra, Coco de Pipoca, Aurinha do Coco, Caboclo Mestiço e Fankani Grupo.</p>
+        <p>É idealizador, instrutor e percussionista do DanzÁfrica Mandén há seis anos.</p>
+      </div>
+    </article>
+
+    <article class="person" id="vinicius">
+      <p class="kicker">04 · Percussão</p>
+      <div class="person-top">
+        <img src="fotos/vini.jpg" alt="Vinicius Morais na percussão do coletivo" />
+        <div>
+          <h2>Vinicius Morais</h2>
+          <p class="role">Idealização, instrução e percussão · também creditado como Vini Morais</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Vinicius Morais é músico, percussionista e olindense. O primeiro contato com a música foi aos seis anos, em casa, com o pai e a música popular brasileira. Participou e ministrou oficinas de vários ritmos. As referências vão da cultura popular de Pernambuco — coco, maracatu, ciranda, cavalo-marinho — ao funk, aos ritmos latinos como songo, rumba e salsa, ao jazz e aos ritmos étnicos africanos.</p>
+        <p>Entre as oficinas, esteve com Adama Keita, harpista do oeste africano. Ministrou oficinas de ritmos étnicos, com destaque para a etnia malinké, em parceria com Tambor da Terra e com o Fankani Grupo. A primeira grande oficina, com o Tambor da Terra, chamou-se Ritmos do Oeste da África. Participou de festivais e encontros como Pré-AMP, Festival de Inverno de Garanhuns, Arraial Instrumental, 1ª edição de Terra e Tinta, Festival Tambor Caboatã, Festival Cena Cumplicidades e o Ciclo Carnavalesco da Prefeitura de Olinda.</p>
+        <p>Com o DanzÁfrica Mandén, participou do projeto Ritmos do Oeste Africano, série de videoaulas sobre três ritmos africanos; do Feito de Dança e Música 2023, na UFPE; da formação do corpo de dança; do curso de percussão de djembês e dununs; de <em>Uma História de Encontros</em>; das oficinas de percussão e dança; da oficina de dança afro com Erick Djembe na sede do Afoxé Omô Nilê Ogunjá; e da aula-show na Escola Municipal Monsenhor Manuel Leonardo de Barros Barreto. É idealizador, instrutor e percussionista do coletivo.</p>
+      </div>
+    </article>
+
+    <article class="person" id="bruno">
+      <p class="kicker">05 · Percussão</p>
+      <div class="person-top">
+        <img src="fotos/bruno.jpg" alt="Bruno Victor" style="object-position:center 18%" />
+        <div>
+          <h2>Bruno Victor</h2>
+          <p class="role">Idealização, instrução e percussão</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Bruno Victor é músico nascido em Recife, percussionista e baterista. É adepto do culto à Jurema e ogan alagbê de candomblé. Integra a nação do maracatu de baque virado Leão Coroado. Participou do Afoxé Ara Odé e do Omi Saba.</p>
+        <p>Atuou como arte-educador no Núcleo Comunitário Compaz, no Alto Santa Terezinha. Foi baterista no grupo Surreal Clube e nos Curingas. Participou dos grupos de coco das Estrelas e Menestreis Cantador e integrou o Fankani Grupo.</p>
+        <p>É idealizador, instrutor e percussionista do DanzÁfrica Mandén há seis anos.</p>
+      </div>
+    </article>
+
+    <article class="person" id="darana">
+      <p class="kicker">06 · Dança</p>
+      <div class="person-top">
+        <img src="fotos/darana.jpg" alt="Darana Costa" style="object-position:center 28%" />
+        <div>
+          <h2>Darana Costa</h2>
+          <p class="role">Dança</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Darana Costa é dançarina do Coletivo DanzÁfrica Mandén. No corpo de dança, trabalha com Juliana Zacarias, Ewelinny Correia, Obailê Santana e Maria Odara Canuto.</p>
+      </div>
+    </article>
+
+    <article class="person" id="ewelinny">
+      <p class="kicker">07 · Dança</p>
+      <div class="person-top">
+        <img src="fotos/ewelinny.jpg" alt="Ewelinny Correia" style="object-position:center 15%" />
+        <div>
+          <h2>Ewelinny Correia</h2>
+          <p class="role">Dança</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Ewelinny Correia é dançarina do Coletivo DanzÁfrica Mandén. Descreve o próprio trabalho a partir do Teatro Negro, das danças e da educação, em diálogo com o Mascaranegras.</p>
+        <p>No coletivo, dança com Juliana Zacarias, Darana Costa, Obailê Santana e Maria Odara Canuto.</p>
+      </div>
+    </article>
+
+    <article class="person" id="obaile">
+      <p class="kicker">08 · Dança</p>
+      <div class="person-top">
+        <img src="fotos/obaile.jpg" alt="Obailê Santana" />
+        <div>
+          <h2>Obailê Santana</h2>
+          <p class="role">Dança</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Obailê Santana é dançarina do Coletivo DanzÁfrica Mandén, com Juliana Zacarias, Darana Costa, Ewelinny Correia e Maria Odara Canuto.</p>
+      </div>
+    </article>
+
+    <article class="person" id="odara">
+      <p class="kicker">09 · Dança</p>
+      <div class="person-top">
+        <div class="monogram" style="width:72mm;height:92mm;font-size:36pt">MO</div>
+        <div>
+          <h2>Maria Odara Canuto</h2>
+          <p class="role">Dança e monitoria</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Maria Odara Canuto é dançarina e monitora do DanzÁfrica Mandén. Em 2023, na abertura da primeira formação de corpo de dança no Muafro, a equipe publicada pela Folha de Pernambuco a nomeia ao lado de Juliana Zacarias, com a percussão de Isaac Souza, Bruno Victor, Vinicius Morais e Tito Farias.</p>
+        <p>Naquela formação, ela resumiu o trabalho assim: “Esta formação de dança também é uma pesquisa sobre a cultura do oeste africano. Nosso desejo é compartilhar os saberes e formar um corpo de dança junto ao DanzÁfrica Mandén”.</p>
+        <p>Segue no corpo de dança do coletivo, com Juliana Zacarias, Darana Costa, Ewelinny Correia e Obailê Santana.</p>
+      </div>
+    </article>
+
+    <article class="person" id="guilherme">
+      <p class="kicker">10 · Percussão</p>
+      <div class="person-top">
+        <img src="fotos/guilherme.jpg" alt="Guilherme Cavalcanti" style="object-position:72% 12%" />
+        <div>
+          <h2>Guilherme Cavalcanti</h2>
+          <p class="role">Percussão</p>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Guilherme Cavalcanti é percussionista do Coletivo DanzÁfrica Mandén, com Bruno Victor, Isaac Souza, Tito Farias e Vinicius Morais.</p>
+      </div>
+    </article>
+
+    <section class="works" id="trabalhos">
+      <p class="kicker">Nossos trabalhos</p>
+      <h2>Do ensaio ao palco</h2>
+      <p class="lead">Oficinas, formações, festivais e o espetáculo. As imagens vêm do release de 21 de janeiro de 2026.</p>
+
+      <div class="year-mark"><strong>2025</strong><span>Espetáculo, aula-show e oficinas</span></div>
+      <div class="gallery">
+        <figure class="wide">
+          <img class="poster" src="fotos/cartaz-encontros.jpg" alt="Cartaz do espetáculo Uma História de Encontros" />
+          <figcaption>Uma História de Encontros. Estreia em 8 de agosto de 2025, 19h, Teatro Fernando Santa Cruz, Largo do Varadouro, Olinda.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/aula-1.jpg" alt="Elenco da aula-show na escola Monsenhor Manuel" />
+          <figcaption>Roda com estudantes na quadra da escola, 29 de novembro de 2025.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/aula-2.jpg" alt="Elenco da aula-show na escola Monsenhor Manuel" style="object-position:center 40%" />
+          <figcaption>Elenco da aula-show na Escola Municipal Monsenhor Manuel Leonardo de Barros Barreto.</figcaption>
+        </figure>
+        <figure class="wide">
+          <img class="photo" src="fotos/aula-3.jpg" alt="Percussão e dança com a turma da escola" style="object-position:center 40%" />
+          <figcaption>Percussão e dança com a turma, no mesmo dia.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/ogunja.jpg" alt="Oficina de dança afro no Afoxé Omô Nilê Ogunjá" />
+          <figcaption>Oficina de dança afro com Erick Djembe na sede do Afoxé Omô Nilê Ogunjá, 21 de novembro de 2025.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/oficinas-poster.jpg" alt="Cartaz das oficinas gratuitas no Muafro" />
+          <figcaption>Oficinas gratuitas de dança e percussão africana no Muafro — Museu de Artes Afro-Brasil Rolando Toro. Percussão malinké, 9h às 12h. Dança mandén, 14h às 17h.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/oficinas-danca.jpg" alt="Oficina de dança no Muafro" />
+          <figcaption>Oficina de dança, Muafro, 2025.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/oficinas-percussao.jpg" alt="Oficina de percussão no Muafro" />
+          <figcaption>Oficina de percussão, Muafro, 2025.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2024</strong><span>Curso de djembê e dunun</span></div>
+      <div class="gallery">
+        <figure class="wide">
+          <img class="poster" src="fotos/curso-poster.jpg" alt="Cartaz do curso de percussão djembê e dunun" />
+          <figcaption>Curso de percussão — djembê e dunun. De 1º de junho a 31 de agosto, sábados, 14h às 17h. Muafro, Rua Mariz e Barros, 328, Recife. Inscrições de 15 a 31 de maio.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/ensaio-2024-a.jpg" alt="Turma do curso de percussão em 2024" />
+          <figcaption>Turma do curso, 2024.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/ensaio-2024-b.jpg" alt="Ensaio de percussão em 2024" />
+          <figcaption>Ensaio no Muafro, 2024.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2023</strong><span>Primeira formação de corpo de dança</span></div>
+      <div class="gallery">
+        <figure>
+          <img class="poster" src="fotos/formacao-poster.jpg" alt="Card LeiaJá sobre o coletivo, 21 de agosto de 2023" />
+          <figcaption>Saiu na mídia. LeiaJá, 21 de agosto de 2023.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/formacao-midia.jpg" alt="Turma da formação de corpo de dança no Muafro" style="object-position:center 40%" />
+          <figcaption>Turma da formação de corpo de dança, Muafro, 2023.</figcaption>
+        </figure>
+        <figure class="wide">
+          <img class="poster" src="fotos/formacao-foto.jpg" alt="Divulgação da formação de corpo de dança no Instagram do Muafro" />
+          <figcaption>Divulgação da formação no Muafro. Sábados, 15h às 16h30, de 2 de setembro a 19 de dezembro. Rua Mariz e Barros, 328, Recife.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/agenda-cultural.jpg" alt="Agenda Cultural do Recife anuncia a formação" />
+          <figcaption>Agenda Cultural do Recife, 11 de agosto de 2023. Abertura de vagas para a formação no Muafro.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/leao-programa.jpg" alt="Programação da 15ª Mostra de Música Leão do Norte" />
+          <figcaption>15ª Mostra de Música Leão do Norte, 9 a 30 de novembro de 2023. Sesc Santo Amaro, Recife.</figcaption>
+        </figure>
+        <figure class="wide">
+          <img class="poster" src="fotos/leao-banner.jpg" alt="Oficina de dança Ritmos do Oeste da África na Mostra Leão do Norte" />
+          <figcaption>Oficina de dança Ritmos do Oeste da África, com Juliana Zacarias. 13 e 14 de novembro, 19h às 21h. Sesc Santo Amaro.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/ufpe-1.jpg" alt="Cartaz Feito de Dança e Música no MiRACo UFPE" />
+          <figcaption>Feito de Dança e Música. MiRACo, sala de dança CEC, UFPE. Quartas, 13h30 às 16h.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/ufpe-2.jpg" alt="Cartaz Ritmos da dança e da música na UFPE" />
+          <figcaption>Ritmos da dança e da música. Projeto de extensão na UFPE.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/ufpe-3.jpg" alt="Registro do encerramento da oficina Feito de Dança e Música" />
+          <figcaption>Registro do segundo e do último dia da oficina Feito de Dança e Música, com o coletivo, na UFPE. Coordenação de Maria Acselrad.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/ufpe-4.jpg" alt="Cartaz Feito de dança e música, março de 2023" />
+          <figcaption>Cartaz Feito de dança & música, março de 2023. Quartas, na sala de dança do CAC, UFPE.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/certificado.jpg" alt="Certificado da 21ª Semana Nacional de Museus" />
+          <figcaption>21ª Semana Nacional de Museus, 15 a 21 de maio de 2023, Muafro, Olinda. Juliana Zacarias ministrou a oficina Dança do Oeste da África, 3 horas.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/certificado-foto.jpg" alt="Oficina no Muafro durante a Semana Nacional de Museus" style="object-position:center 40%" />
+          <figcaption>Oficina no Muafro, Semana Nacional de Museus.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2022</strong><span>Dança afro para jovens e adultos</span></div>
+      <div class="gallery">
+        <figure>
+          <img class="poster" src="fotos/danca-2022-poster.jpg" alt="Cartaz da oficina de dança afro em 2022" />
+          <figcaption>Oficina de dança afro para jovens e adultos, com Juliana Zacarias. 21 a 25 de novembro, 18h às 20h, no Barril Malungo. 28 de novembro na Fundarpe.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/danca-2022-foto.jpg" alt="Oficina de dança afro com jovens" />
+          <figcaption>Oficina de dança afro, 2022.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2021</strong><span>Videoaulas e Encruzilhadas Sonoras</span></div>
+      <div class="gallery">
+        <figure>
+          <img class="poster" src="fotos/videoaulas.jpg" alt="Cartaz das videoaulas Ritmos do Oeste Africano" />
+          <figcaption>DanzÁfrica Mandén apresenta Ritmos do Oeste Africano, videoaulas. LAB Olinda, Lei Aldir Blanc. Prefeitura de Olinda, Secretaria Especial da Cultura e Ministério do Turismo.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/encruzilhadas-poster.jpg" alt="Cartaz do festival Encruzilhadas Sonoras" />
+          <figcaption>Encruzilhadas Sonoras, 7 de agosto, 18h. Exibição de um trecho de Cena de Vinhetas do Coletivo DanzÁfrica Mandén, no Solar 44.</figcaption>
+        </figure>
+        <figure class="wide">
+          <img class="photo" src="fotos/encruzilhadas-palco.jpg" alt="Coletivo no palco do Encruzilhadas Sonoras" />
+          <figcaption>Cena de Vinhetas, Encruzilhadas Sonoras, 2021.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2020</strong><span>Presença Africana e curso no Sesc</span></div>
+      <div class="prose">
+        <p>No projeto Presença Africana, o coletivo convida o público a confirmar, no canal do YouTube, os vídeos e os materiais de apoio produzidos. No mesmo ano, o curso Ritmos do Oeste da África entra na programação da Rede Sesc PE: início em 13 de outubro de 2020, terças, 13h30 às 16h. A proposta encaminhada ao Sesc previa ainda um curso de danças do oeste africano para jovens e adultos, de 6 de outubro a 17 de novembro, terças e quintas, das 16h às 17h30, no projeto Cultura em Rede / Transborda as Linguagens da Cena. Em 2020 o coletivo também foi contemplado no Edital de Criação, Fruição e Difusão LAB PE.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img class="photo" src="fotos/presenca-1.jpg" alt="Peça do projeto Presença Africana sobre os vídeos no YouTube" />
+          <figcaption>Presença Africana. Convite para os vídeos do projeto no YouTube.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/presenca-2.jpg" alt="Peça do projeto Presença Africana sobre materiais de apoio" />
+          <figcaption>Presença Africana. Materiais de apoio produzidos pelo projeto.</figcaption>
+        </figure>
+        <figure class="wide">
+          <img class="poster" src="fotos/curso-sesc.jpg" alt="Cartaz do Curso de Ritmos do Oeste da África no Sesc" />
+          <figcaption>Curso de Ritmos do Oeste da África. Rede Sesc PE. Início terça, 13 de outubro de 2020, 13h30 às 16h.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2019</strong><span>Aulas, Sonora, coco e capoeira</span></div>
+      <div class="prose">
+        <p>Em 7 de outubro de 2019, Juliana Zacarias conduziu atividade de ensino-aprendizagem de danças do oeste da África na disciplina Danças Tradicionais do Nordeste 1, no Departamento de Artes da UFPE, das 19h às 22h, com carga de 3 horas, sob coordenação da professora Maria Acselrad.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img class="poster" src="fotos/dancas-cartaz.jpg" alt="Cartaz Danças do Oeste Africano com Juliana Zacarias" />
+          <figcaption>Danças do Oeste Africano, com Juliana Zacarias. Segundas e quartas, 17h. Sesc Santo Amaro.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/dancas-foto.jpg" alt="Turma da oficina Danças do Oeste Africano" />
+          <figcaption>Turma da oficina, 2019.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/cumbe-poster.jpg" alt="Apresentação de dança no Marco Zero, à noite" />
+          <figcaption>Apresentação no Marco Zero, 29 de abril de 2019, Dia Internacional da Dança.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/cumbe-show.jpg" alt="Cartaz do aulão de danças do oeste africano no Marco Zero" />
+          <figcaption>Aulão de danças do oeste africano com Juliana Zacarias e percussão ao vivo com Isaac Souza. 17h, Marco Zero.</figcaption>
+        </figure>
+        <figure class="wide">
+          <img class="photo" src="fotos/cumbe-grupo.jpg" alt="Grupo reunido após a apresentação de 2019" />
+          <figcaption>Grupo reunido após a apresentação.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/sonora-2019-poster.jpg" alt="Cartaz do DanzÁfrica Mandén no Sonora Olinda 2019" />
+          <figcaption>Sonora — Festival de Música Instrumental de Olinda, 2019. 26 de outubro, 20h30, Mercado da Ribeira. Entrada gratuita.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/sonora-2019-show.jpg" alt="Apresentação do coletivo no Sonora 2019" />
+          <figcaption>Apresentação no Sonora Olinda, 2019.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/coco-poster.jpg" alt="Cartaz do Encontro de Coco no Bar do Jundu" />
+          <figcaption>Encontro de Coco, 3 de fevereiro, 19h45, Bar do Jundu, Ilha de Deus. Com Mestre Lia e Trio Pé de Bode, Mestre Ulisses, Coco de Seu Mané, DanzÁfrica Mandén e Shell Osmo com Leilão em Chamas.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/coco-show.jpg" alt="Apresentação no Encontro de Coco" />
+          <figcaption>Noite do Encontro de Coco, 2019.</figcaption>
+        </figure>
+        <figure>
+          <img class="poster" src="fotos/capoeira-poster.jpg" alt="Cartaz do Encontro de Capoeira Angola Meu Patuá" />
+          <figcaption>Encontro de Capoeira Angola Meu Patuá, com participação do coletivo.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/capoeira-foto.jpg" alt="Roda com percussão no encontro de capoeira" />
+          <figcaption>Percussão e roda no encontro de capoeira, 2019.</figcaption>
+        </figure>
+      </div>
+
+      <div class="year-mark"><strong>2018</strong><span>Sonora Olinda</span></div>
+      <div class="gallery">
+        <figure class="wide">
+          <img class="poster" src="fotos/sonora-2018-card.jpg" alt="Juliana Zacarias no Sonora Olinda 2018" />
+          <figcaption>Juliana Zacarias, dança. Sonora Olinda, 28 de outubro de 2018, Solar de Maria, 16h.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/sonora-2018-a.jpg" alt="Ensaio ou apresentação do Sonora 2018" />
+          <figcaption>Sonora Olinda, 2018.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="fotos/sonora-2018-b.jpg" alt="Dança em apresentação de 2018" />
+          <figcaption>Dança em apresentação, 2018.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="close" id="ficha">
+      <p class="kicker">Créditos</p>
+      <h2>Ficha técnica</h2>
+      <p class="lead">Uma só formação. Todos os nomes abaixo são o Coletivo DanzÁfrica Mandén.</p>
+      <ul class="sheet-list">
+        <li><span>Pesquisa</span><b>Juliana Zacarias</b></li>
+        <li><span>Idealização e instrução</span><b>Juliana Zacarias, Vinicius Morais, Tito Farias, Isaac Souza e Bruno Victor</b></li>
+        <li><span>Dança</span><b>Juliana Zacarias, Darana Costa, Ewelinny Correia, Obailê Santana e Maria Odara Canuto</b></li>
+        <li><span>Percussão</span><b>Bruno Victor, Guilherme Cavalcanti, Isaac Souza, Tito Farias e Vinicius Morais</b></li>
+        <li><span>Produção</span><b>Coletivo DanzÁfrica Mandén</b></li>
+        <li><span>Redes sociais</span><b>Coletivo DanzÁfrica Mandén</b></li>
+        <li><span>Assessoria de imprensa</span><b>Daniel Lima</b></li>
+      </ul>
+
+      <div class="two">
+        <div class="panel">
+          <p class="kicker">Contato</p>
+          <p>(81) 99591-6267<br />(81) 98286-8113</p>
+          <p>coletivodanzafricamanden@gmail.com</p>
+          <p>Recife e Olinda, Pernambuco</p>
+        </div>
+        <div class="panel">
+          <p class="kicker">Redes</p>
+          <p><a href="https://www.instagram.com/danzafrica/">Instagram @danzafrica</a></p>
+          <p><a href="https://linktr.ee/DanzAfricaManden">linktr.ee/DanzAfricaManden</a></p>
+          <p>YouTube e Facebook também estão no link do coletivo.</p>
+        </div>
+      </div>
+      <p class="note">Release artístico, dezembro de 2026. Parceria de formação: Muafro — Museu de Artes Afro-Brasil Rolando Toro, Rua Mariz e Barros, 328, Recife Antigo.</p>
+    </section>
+  </main>
+</body>
+</html>

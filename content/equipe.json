@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "juliana-zacarias",
+    "name": "Juliana Zacarias",
+    "role": "Dança, pesquisa e idealização.",
+    "bio": "Dançarina, mediadora cultural e professora. Precursora do coletivo e coreógrafa de Uma História de Encontros.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/juliana.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/sairacazju/"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/channel/UCez0nSSAyx35ZNERivoJaRg"
+      }
+    ],
+    "release": "Juliana Zacarias é dançarina, mediadora cultural, professora e precursora do coletivo DanÁfrica Mandén. Nascida em São Paulo, é estudiosa dos ritmos e da história político-cultural do Oeste da África, desenvolvendo trabalhos com essa temática há 13 anos. Aprendeu sobre a cultura musical com seu pai, que era músico, mas iniciou sua trajetória nas artes por meio do teatro, em 2012, na cidade de Foz do Iguaçu, onde concluiu sua primeira graduação em Mediação Cultural, Artes e Letras.<br><br>Em 2013, iniciou aulas de percussão de atabaque, tornou-se integrante do maracatu da cidade, Alvorada Nova, e participou de diversas apresentações na fronteira entre Brasil, Argentina e Paraguai. No mesmo ano, iniciou os estudos e a prática da teoria e da dança do Oeste da África, construindo sua formação a partir dos ensinamentos de mestras e mestres guineanos, por meio de cursos, vivências e workshops.<br><br>Desde 2017, Juliana vem desenvolvendo, ininterruptamente, a difusão dessa cultura junto ao coletivo, no Estado de Pernambuco. Atualmente, é graduanda em Dança-Licenciatura, cursando o 8º período, e mestranda no Programa de Pós-Graduação em Antropologia (2024). Ao longo de sua trajetória, difundiu seus conhecimentos em projetos de extensão, como o projeto contemplado, em 2020, no Edital de Criação, Fruição e Difusão LAB PE, pela Lei Federal nº 14.017/2020 e pela Lei Estadual nº 17.057/2020. Em 2022, teve aprovação no projeto “Curso de Teoria e Prática dos Ritmos do Oeste da África”, no Programa de Estímulo à Cultura (PEC), da Diretoria de Cultura da Proex, na chamada 03/2021 de Bolsas de Incentivo à Criação Cultural (BICC). Também realizou o projeto “Feito de Dança e Música”, na disciplina de Danças Tradicionais do Nordeste 1 e 2, atuando como mediadora de dança, história e geografia do Oeste africano.<br><br>Em 2023, foi premiada no 1º Prêmio Pretas Potências, na categoria Artes Cênicas / Bastidores."
+  },
+  {
+    "slug": "darana-costa",
+    "name": "Darana Costa",
+    "role": "Dança",
+    "bio": "Dançarina do espetáculo Uma História de Encontros.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/darana.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/daranago_afroodara/"
+      }
+    ],
+    "release": "Darana Costa integra o corpo de dança do DanzÁfrica Mandén na estreia de *Uma História de Encontros*, em 8 de agosto de 2025, no Teatro Fernando Santa Cruz, em Olinda.\n\nA ficha publicada pela Fundarpe e pela assessoria do espetáculo a credita entre as dançarinas, ao lado de Juliana Zacarias, Ewelinny Correia, Obailê Santana e Maria Odara Canuto."
+  },
+  {
+    "slug": "ewelinny-correia",
+    "name": "Ewelinny Correia",
+    "role": "Dança",
+    "bio": "Dançarina do espetáculo. Atua no Teatro Negro, nas danças e na educação.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/ewelinny2.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/ewelinny/"
+      }
+    ],
+    "release": "Ewelinny Correia é dançarina de *Uma História de Encontros*. Na apresentação pública, descreve o próprio trabalho a partir do Teatro Negro, das danças e da educação, em diálogo com o Mascaranegras.\n\nNa ficha do espetáculo, publicada pela Fundarpe, aparece no corpo de dança com Juliana Zacarias, Darana Costa, Obailê Santana e Maria Odara Canuto."
+  },
+  {
+    "slug": "obaile-santana",
+    "name": "Obailê Santana",
+    "role": "Dança",
+    "bio": "Dançarina do espetáculo Uma História de Encontros.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/obaile.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/obailems1/"
+      }
+    ],
+    "release": "Obailê Santana integra o corpo de dança do DanzÁfrica Mandén na estreia de *Uma História de Encontros*, no Teatro Fernando Santa Cruz, Mercado Eufrásio Barbosa, em Olinda.\n\nA ficha do espetáculo a credita como dançarina, junto a Juliana Zacarias, Darana Costa, Ewelinny Correia e Maria Odara Canuto."
+  },
+  {
+    "slug": "maria-odara-canuto",
+    "name": "Maria Odara Canuto",
+    "role": "Dança",
+    "bio": "Dançarina e monitora. Esteve na formação de corpo de dança de 2023 e na estreia de 2025.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/odara.webp",
+    "socials": [],
+    "release": "Maria Odara Canuto é dançarina e monitora do DanzÁfrica Mandén. Em 2023, na abertura da primeira formação de corpo de dança no Muafro, a equipe publicada pela Folha de Pernambuco a nomeia ao lado de Juliana Zacarias, com a percussão de Isaac Souza, Bruno Victor, Vinicius Morais e Tito Farias.\n\nNaquela formação, ela resumiu o trabalho assim: “Esta formação de dança também é uma pesquisa sobre a cultura do oeste africano. Nosso desejo é compartilhar os saberes e formar um corpo de dança junto ao DanzÁfrica Mandén”.\n\nNa estreia de *Uma História de Encontros*, em 2025, a ficha da Fundarpe a credita entre as dançarinas do espetáculo."
+  },
+  {
+    "slug": "guilherme-cavalcanti",
+    "name": "Guilherme Cavalcanti",
+    "role": "Percussão",
+    "bio": "Percussionista de Uma História de Encontros.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/guilherme.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/guicavalcanti3/"
+      }
+    ],
+    "release": "Guilherme Cavalcanti integra a percussão de *Uma História de Encontros*. A ficha publicada pela Fundarpe o credita ao lado de Vini Morais, Isaac Souza, Tito Farias e Bruno Victor.\n\nO espetáculo estreou em 8 de agosto de 2025 no Teatro Fernando Santa Cruz, em Olinda, com dança, percussão e canto da tradição Malinke."
+  },
+  {
+    "slug": "isaac-souza",
+    "name": "Isaac Souza",
+    "role": "Percussão e idealização",
+    "bio": "Músico, percussionista e arte-educador de Brasília Teimosa. Pesquisa ritmos Malinke e a cultura popular pernambucana.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/isaac.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/isaacsouzamusica/"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/c/CocodaResist%C3%AAncia"
+      }
+    ],
+    "release": "Isaac Souza é músico, percussionista e arte-educador, nascido em Recife. Cresceu no bairro de Brasília Teimosa, onde teve sua primeira experiência com a música aos 5 anos de idade, por meio do Maracatu Nação Erê, no qual permaneceu até os 8 anos. Nesse período, teve a oportunidade de tocar com grandes artistas, como Naná Vasconcelos, experiência que, mesmo ainda muito jovem, foi determinante para sua escolha profissional. Aos 9 anos, iniciou o curso de percussão no Movimento Pró-Criança, concluindo sua formação aos 18 anos. Durante esse percurso, participou da Orquestra do Movimento Pró-Criança, integrou o Maracatu Andarilho e o Coral do Movimento Pró-Criança, com o qual participou da gravação de um CD.<br><br>Atualmente, Isaac Souza integra a formação fixa do grupo SaGrama. Com o grupo, participou da gravação do CD “Na Trilha de Uma Missão”, lançado em 2022, em parceria com Gonzaga Leal, trabalho fundamentado na pesquisa sobre a obra de Mário de Andrade. Entre 2014 e 2016, fez parte da banda de Nonô Germano, um dos nomes do frevo em Pernambuco e filho do cantor e compositor Claudionor Germano.<br><br>Na cultura popular, o músico reúne experiências com o Coco de Roda. É um dos líderes do Coco da Resistência, onde divide os vocais e rege a percussão, explorando diferentes vertentes do coco de roda pernambucano. Também participou da criação dos arranjos do CD “Cultura Resiste”, lançado pelo grupo em 2018. Com Edmilson do Coco, atua como zabumbeiro e participou da produção musical de seu primeiro CD, intitulado “Eu Sou Verdadeiro”, lançado em abril de 2022.<br><br>Ainda no universo da cultura popular, integrou a última formação da banda de Aurinha do Coco, importante mestra e representante feminina do coco de roda, reconhecida por sua marcante contribuição à cultura pernambucana, falecida em 2022. No grupo vocal feminino Encantaria, Isaac integra a percussão e participou do EP “Meu Canto É Forte”, lançado em 2020.<br><br>Em suas pesquisas percussivas, destaca-se o estudo dos ritmos do Oeste do continente africano, também conhecidos como Malinké."
+  },
+  {
+    "slug": "tito-farias",
+    "name": "Tito Farias",
+    "role": "Percussão e idealização",
+    "bio": "Músico e percussionista de Recife. Pesquisa a cultura regional e africana há seis anos no coletivo.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/tito.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/fariastito82/"
+      }
+    ],
+    "release": "Tito Farias, músico percussionista, natural de Recife. Teve seu primeiro contato com a música ainda em casa, ouvindo músicas com os seus pais, e despertou para a música percussiva através do contato com a Capoeira. Participou de oficinas de vários ritmos regionais e africanos, como Oficina de Dununs e Djembes em Olinda, Afro Batida 1.0 e 2.0 e Confecção de Instrumentos (NUFAC). Pesquisador da cultura regional e africana, já participou de festivais e encontros de música, tais como Festival Tambor Caboatã, primeira edição do Terra e Tinta, Festival Kipupa Malunguinho, Festival Verão a Dois Tempos (Coimbra - Portugal) e Festival Andanças (Reguengos de Monsaraz - Portugal).<br><br>Já realizou trabalhos com A Parte Percussiva, Casas Populares da BR 23, Nando Cordel, Tambor da Terra, Caboclo Mestiço, Forropiando e Fankani Grupo. Atualmente, desenvolve trabalhos com o DanzÁfrica Mandén, Afro Rabecado e com a Mestra Ana Lúcia e Raízes do Coco."
+  },
+  {
+    "slug": "vinicius-morais",
+    "name": "Vini Morais",
+    "role": "Percussão e idealização",
+    "bio": "Músico e percussionista olindense.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/vini.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/vinicius.x.morais/"
+      }
+    ],
+    "release": "Percussionista e olindense, teve seu primeiro contato com a música aos seis anos de idade, em casa, onde seu pai já lhe apresentava a música popular brasileira. Suas influências abrangem os ritmos do Oeste Africano, os ritmos latinos e as manifestações da cultura popular pernambucana. Participou e ministrou oficinas de diversos ritmos, com destaque para aqueles pertencentes à cultura Mandén.<br><br>Entre as oficinas das quais participou, destaca-se a realizada com Adama Keita, harpista do Oeste Africano. Também ministrou oficinas de ritmos étnicos, especialmente os do Oeste Africano, em parceria com Tambor da Terra, Fankani Grupo e o Coletivo Danza’África Mandén. Sua primeira grande oficina foi realizada em parceria com o Tambor da Terra, intitulada “Ritmos do Oeste da África”. Participou de festivais e encontros musicais, como o Festival Pré-AMP, o Festival de Inverno de Garanhuns, o Arraial Instrumental, a 1ª Edição Terra e Tinta, o Festival Tambor Caboatã, o Festival Cena Cumplicidades e o Ciclo Carnavalesco da Prefeitura de Olinda.<br><br>Participou de diversos trabalhos junto ao Coletivo Danza’África Mandén, entre eles o projeto “Ritmos do Oeste Africano”, que apresenta uma série de webvídeos com videoaulas sobre três ritmos africanos. Também integrou o projeto Feitio de Dança e Música, realizado na UFPE; a Formação do Corpo de Dança do Coletivo Danza’África Mandén; o Curso de Percussão Djembes e Dununs; o espetáculo “Uma História de Encontros”; e as Oficinas de Percussão e Dança vinculadas ao mesmo espetáculo. Participou ainda da Oficina de Dança Afro com Erick Djembe, na sede do Afoxé Omô Nilê Ogunjá; de uma aula-show com o Coletivo Danz’África Mandén, na Escola Municipal Monsenhor Manuel Leonardo de Barros Barreto; do Festival Kizomba 2026, com Erick Djembe e o Coletivo Danz’África Mandén; do 6º Encontro de Culturas e Tradições — Meu Patuá, com Natty Fonseca e Danz’África Mandén; e, mais recentemente, de uma apresentação no Dragão do Mar, com o Coletivo Danz’África Mandén e Erick Djembe."
+  },
+  {
+    "slug": "bruno-victor",
+    "name": "Bruno Victor",
+    "role": "Percussão e idealização",
+    "bio": "Músico, percussionista e baterista de Recife. Seis anos no DanzÁfrica Mandén.",
+    "photo": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/equipe/bruno.webp",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/brunovictor81/"
+      }
+    ],
+    "release": "Bruno Victor Ferreira de Lima (Bruno Victor) é pernambucano de Olinda, músico, percussionista, baterista, luthier de tambores, pesquisador da cultura africana e Ogan de Candomblé. Integra a nação de maracatu de baque virado Leão Coroado e iniciou sua pesquisa sobre os ritmos africanos com o grupo Fankani, em Olinda. Também integrou o Afoxé Ara Odé e o Omi Saba.<br><br>Atuou como arte-educador no Núcleo Comunitário Compaz, no Alto Santa Terezinha, e participou de diversos grupos musicais, entre eles Surreal Clube, Os Curingas, Coco das Estrelas e Menestréis Cantador. Atualmente, integra o coletivo DanzÁfrica Mandén, no qual atua há seis anos, difundindo as tradições africanas por meio da dança e da música.<br><br>Além da atuação artística, fabrica tambores Ilú, realiza manutenção de instrumentos de percussão e ministra aulas de percussão para crianças e adultos. Em 2025, participou da montagem do espetáculo <em>Ibejis brincam com a morte</em>, do Mamulengo Água de Cacimba, como diretor musical, desenvolvendo a musicalidade da brincadeira a partir dos ritmos tradicionais. Também assina a percussão do espetáculo <em>Uma História de Encontros</em>."
+  }
+]

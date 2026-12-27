@@ -1,0 +1,475 @@
+[
+  {
+    "id": "album-bacnare",
+    "slug": "integracao-bacnare-erick-jamal",
+    "title": "Bacnaré e Erick Jamal",
+    "summary": "Carrossel de 4 de outubro de 2026 no @danzafrica: integração com o Bacnaré (Ballet da Cultura Negra de Recife) e Erick Jamal, a convite de Dn. Antônia e Tiago Ferreira.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/integracao-bacnare-erick-jamal/2026-10-04-01.webp",
+    "photos": [
+      {
+        "id": "ig-2026-10-04-01",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/integracao-bacnare-erick-jamal/2026-10-04-01.webp",
+        "alt": "Percussão no encontro com Bacnaré e Erick Jamal, publicado em 4 de outubro de 2026",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "ig-2026-10-04-02",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/integracao-bacnare-erick-jamal/2026-10-04-02.webp",
+        "alt": "Sopros e tambor no mesmo encontro, segunda foto do carrossel",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "ig-2026-10-04-03",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/integracao-bacnare-erick-jamal/2026-10-04-03.webp",
+        "alt": "Dança no encontro de 4 de outubro de 2026, terceira foto do carrossel",
+        "credit": "Instagram @danzafrica"
+      }
+    ]
+  },
+  {
+    "id": "album-espetaculo",
+    "slug": "espetaculo-uma-historia-de-encontros",
+    "title": "Uma História de Encontros",
+    "summary": "Campanha de julho de 2025 no @danzafrica para a estreia de 8 de agosto no Teatro Fernando Santa Cruz, em Olinda: foto, capas dos reels e peças da divulgação.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/2025-07-15-foto.webp",
+    "photos": [
+      {
+        "id": "ig-2025-07-15",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/2025-07-15-foto.webp",
+        "alt": "Foto de 15 de julho de 2025 convidando para Uma História de Encontros",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "ig-2025-07-21",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/2025-07-21-video-capa.webp",
+        "alt": "Capa do reel de 21 de julho de 2025 sobre o espetáculo",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "ig-2025-07-08",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/2025-07-08-video-capa.webp",
+        "alt": "Capa do reel de 8 de julho de 2025, prévia do espetáculo",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "rd-1",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/feed.webp",
+        "alt": "Arte de feed da campanha Uma História de Encontros",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "rd-2",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/stories.webp",
+        "alt": "Arte de stories da campanha Uma História de Encontros",
+        "credit": "Instagram @danzafrica"
+      },
+      {
+        "id": "esp-1",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/foto-danzafrica.webp",
+        "alt": "Coletivo DanzÁfrica Mandén em foto oficial do espetáculo",
+        "credit": "Acervo DanzÁfrica Mandén"
+      },
+      {
+        "id": "esp-2",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/banner-final.webp",
+        "alt": "Banner oficial do espetáculo Uma História de Encontros",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "esp-3",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/cartaz-a3.webp",
+        "alt": "Cartaz A3 do espetáculo",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "esp-4",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/espetaculo-uma-historia-de-encontros/ingresso.webp",
+        "alt": "Ingresso do espetáculo Uma História de Encontros",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-identidade",
+    "slug": "identidade-visual",
+    "title": "Identidade visual",
+    "summary": "Marca, avatares e aplicações da paleta oficial do coletivo.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/logo-quadrada-amarelo.webp",
+    "photos": [
+      {
+        "id": "id-1",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/logo-quadrada-marrom.webp",
+        "alt": "Logomarca quadrada marrom",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-2",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/logo-quadrada-branco.webp",
+        "alt": "Logomarca quadrada branca",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-3",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/logo-quadrada-amarelo.webp",
+        "alt": "Logomarca quadrada amarela",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-4",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/logo-retangular-marrom.webp",
+        "alt": "Logomarca retangular marrom",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-5",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/dancer-icon.webp",
+        "alt": "Ícone da dançarina",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-6",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/avatar-01.webp",
+        "alt": "Avatar oficial 01",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-7",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/avatar-02.webp",
+        "alt": "Avatar oficial 02",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      },
+      {
+        "id": "id-8",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/identidade-visual/avatar-03.webp",
+        "alt": "Avatar oficial 03",
+        "credit": "Identidade visual DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-oficinas-muafro-2025",
+    "slug": "oficinas-muafro-2025",
+    "title": "Oficinas gratuitas no Muafro, 2025",
+    "summary": "Cartaz e registros das oficinas gratuitas de dança e percussão africana. Percussão malinké, 9h às 12h. Dança mandén, 14h às 17h.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficinas-muafro-2025/oficinas-danca.webp",
+    "photos": [
+      {
+        "id": "of-2025-poster",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficinas-muafro-2025/oficinas-poster.webp",
+        "alt": "Cartaz das oficinas gratuitas de dança e percussão no Muafro",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "of-2025-danca",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficinas-muafro-2025/oficinas-danca.webp",
+        "alt": "Oficina de dança no Muafro, 2025",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "of-2025-percussao",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficinas-muafro-2025/oficinas-percussao.webp",
+        "alt": "Oficina de percussão no Muafro, 2025",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-aula-show-2025",
+    "slug": "aula-show-monsenhor-2025",
+    "title": "Aula-show na Escola Monsenhor Manuel",
+    "summary": "29 de novembro de 2025, na Escola Municipal Monsenhor Manuel Leonardo de Barros Barreto.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/aula-show-monsenhor-2025/aula-2.webp",
+    "photos": [
+      {
+        "id": "aula-1",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/aula-show-monsenhor-2025/aula-1.webp",
+        "alt": "Roda com estudantes na quadra da escola",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "aula-2",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/aula-show-monsenhor-2025/aula-2.webp",
+        "alt": "Elenco da aula-show",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "aula-3",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/aula-show-monsenhor-2025/aula-3.webp",
+        "alt": "Percussão e dança com a turma da escola",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-ogunja-2025",
+    "slug": "oficina-ogunja-2025",
+    "title": "Oficina no Afoxé Omô Nilê Ogunjá",
+    "summary": "Oficina de dança afro com Erick Djembe, 21 de novembro de 2025.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-ogunja-2025/ogunja.webp",
+    "photos": [
+      {
+        "id": "ogunja",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-ogunja-2025/ogunja.webp",
+        "alt": "Oficina de dança afro na sede do Afoxé Omô Nilê Ogunjá",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-curso-2024",
+    "slug": "curso-djembe-dunun-2024",
+    "title": "Curso de djembê e dunun, 2024",
+    "summary": "De 1º de junho a 31 de agosto, sábados, 14h às 17h. Muafro, Rua Mariz e Barros, 328, Recife.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/curso-djembe-dunun-2024/ensaio-2024-a.webp",
+    "photos": [
+      {
+        "id": "curso-poster",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/curso-djembe-dunun-2024/curso-poster.webp",
+        "alt": "Cartaz do curso de percussão djembê e dunun",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "ensaio-2024-a",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/curso-djembe-dunun-2024/ensaio-2024-a.webp",
+        "alt": "Turma do curso de percussão em 2024",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "ensaio-2024-b",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/curso-djembe-dunun-2024/ensaio-2024-b.webp",
+        "alt": "Ensaio de percussão no Muafro, 2024",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-formacao-2023",
+    "slug": "formacao-corpo-de-danca-2023",
+    "title": "Formação de corpo de dança, 2023",
+    "summary": "Sábados, 15h às 16h30, de 2 de setembro a 19 de dezembro. Muafro, Rua Mariz e Barros, 328, Recife.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/formacao-corpo-de-danca-2023/formacao-midia.webp",
+    "photos": [
+      {
+        "id": "formacao-midia",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/formacao-corpo-de-danca-2023/formacao-midia.webp",
+        "alt": "Turma da formação de corpo de dança no Muafro, 2023",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "formacao-foto",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/formacao-corpo-de-danca-2023/formacao-foto.webp",
+        "alt": "Divulgação da formação de corpo de dança",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "agenda-cultural",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/formacao-corpo-de-danca-2023/agenda-cultural.webp",
+        "alt": "Agenda Cultural do Recife anuncia a formação, 11 de agosto de 2023",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "formacao-poster",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/formacao-corpo-de-danca-2023/formacao-poster.webp",
+        "alt": "Card do LeiaJá sobre o coletivo, 21 de agosto de 2023",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-leao-2023",
+    "slug": "oficina-leao-do-norte-2023",
+    "title": "Oficina na Mostra Leão do Norte",
+    "summary": "Oficina de dança Ritmos do Oeste da África, com Juliana Zacarias. 13 e 14 de novembro de 2023, 19h às 21h, Sesc Santo Amaro.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-leao-do-norte-2023/leao-banner.webp",
+    "photos": [
+      {
+        "id": "leao-banner",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-leao-do-norte-2023/leao-banner.webp",
+        "alt": "Oficina de dança Ritmos do Oeste da África na Mostra Leão do Norte",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "leao-programa",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-leao-do-norte-2023/leao-programa.webp",
+        "alt": "Programação da 15ª Mostra de Música Leão do Norte",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-ufpe-2023",
+    "slug": "feito-de-danca-e-musica-2023",
+    "title": "Feito de Dança e Música, 2023",
+    "summary": "Oficina na UFPE, quartas, 13h30 às 16h, com coordenação de Maria Acselrad.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/feito-de-danca-e-musica-2023/ufpe-3.webp",
+    "photos": [
+      {
+        "id": "ufpe-1",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/feito-de-danca-e-musica-2023/ufpe-1.webp",
+        "alt": "Cartaz Feito de Dança e Música no MiRACo UFPE",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "ufpe-2",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/feito-de-danca-e-musica-2023/ufpe-2.webp",
+        "alt": "Cartaz Ritmos da dança e da música na UFPE",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "ufpe-3",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/feito-de-danca-e-musica-2023/ufpe-3.webp",
+        "alt": "Registro da oficina Feito de Dança e Música",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "ufpe-4",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/feito-de-danca-e-musica-2023/ufpe-4.webp",
+        "alt": "Cartaz Feito de dança e música, março de 2023",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-museus-2023",
+    "slug": "oficina-semana-museus-2023",
+    "title": "Semana Nacional de Museus, 2023",
+    "summary": "Oficina Dança do Oeste da África, 3 horas, de 15 a 21 de maio de 2023, no Muafro, em Olinda. Ministrada por Juliana Zacarias.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-semana-museus-2023/certificado-foto.webp",
+    "photos": [
+      {
+        "id": "certificado",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-semana-museus-2023/certificado.webp",
+        "alt": "Certificado da 21ª Semana Nacional de Museus",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "certificado-foto",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-semana-museus-2023/certificado-foto.webp",
+        "alt": "Oficina no Muafro durante a Semana Nacional de Museus",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-danca-2022",
+    "slug": "oficina-danca-afro-2022",
+    "title": "Oficina de dança afro, 2022",
+    "summary": "Para jovens e adultos, com Juliana Zacarias. 21 a 25 de novembro, 18h às 20h, no Barril Malungo. 28 de novembro na Fundarpe.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-danca-afro-2022/danca-2022-foto.webp",
+    "photos": [
+      {
+        "id": "danca-2022-poster",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-danca-afro-2022/danca-2022-poster.webp",
+        "alt": "Cartaz da oficina de dança afro em 2022",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "danca-2022-foto",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/oficina-danca-afro-2022/danca-2022-foto.webp",
+        "alt": "Oficina de dança afro com jovens",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-videoaulas-2021",
+    "slug": "videoaulas-ritmos-oeste-2021",
+    "title": "Videoaulas Ritmos do Oeste Africano",
+    "summary": "Série de videoaulas. LAB Olinda, Lei Aldir Blanc. Prefeitura de Olinda, Secretaria Especial da Cultura e Ministério do Turismo.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/videoaulas-ritmos-oeste-2021/videoaulas.webp",
+    "photos": [
+      {
+        "id": "videoaulas",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/videoaulas-ritmos-oeste-2021/videoaulas.webp",
+        "alt": "Cartaz das videoaulas Ritmos do Oeste Africano",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-presenca",
+    "slug": "presenca-africana",
+    "title": "Presença Africana",
+    "summary": "Peças do projeto sobre os vídeos e os materiais de apoio.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/presenca-africana/presenca-1.webp",
+    "photos": [
+      {
+        "id": "presenca-1",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/presenca-africana/presenca-1.webp",
+        "alt": "Peça do projeto Presença Africana sobre os vídeos no YouTube",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "presenca-2",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/presenca-africana/presenca-2.webp",
+        "alt": "Peça do projeto Presença Africana sobre materiais de apoio",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-sesc-2020",
+    "slug": "curso-ritmos-sesc-2020",
+    "title": "Curso de Ritmos do Oeste da África",
+    "summary": "Rede Sesc PE. Início em 13 de outubro de 2020, terças, 13h30 às 16h.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/curso-ritmos-sesc-2020/curso-sesc.webp",
+    "photos": [
+      {
+        "id": "curso-sesc",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/curso-ritmos-sesc-2020/curso-sesc.webp",
+        "alt": "Cartaz do Curso de Ritmos do Oeste da África no Sesc",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "album-dancas-2019",
+    "slug": "dancas-oeste-sesc-2019",
+    "title": "Danças do Oeste Africano, 2019",
+    "summary": "Com Juliana Zacarias. Segundas e quartas, 17h, no Sesc Santo Amaro.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/dancas-oeste-sesc-2019/dancas-foto.webp",
+    "photos": [
+      {
+        "id": "dancas-cartaz",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/dancas-oeste-sesc-2019/dancas-cartaz.webp",
+        "alt": "Cartaz Danças do Oeste Africano com Juliana Zacarias",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "dancas-foto",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/dancas-oeste-sesc-2019/dancas-foto.webp",
+        "alt": "Turma da oficina Danças do Oeste Africano",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "baoba-cine-2018",
+    "slug": "baoba-cine-2018",
+    "title": "Baobá Cine - Mostra de Filmes Africanos do Recife - 2018",
+    "summary": "Baobá Cine - Mostra de Filmes Africanos do Recife, realizada no Cinema São Luiz em Recife Pernambuco, no ano de 2018.",
+    "cover": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/baoba-cine-2018/baobacine_01.webp",
+    "photos": [
+      {
+        "id": "dancas-cartaz",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/baoba-cine-2018/baobacine_01.webp",
+        "alt": "Cartaz Danças do Oeste Africano com Juliana Zacarias",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      },
+      {
+        "id": "dancas-cartaz",
+        "src": "https://ujqvxjbjrorinkiiuvaj.supabase.co/storage/v1/object/public/media/galeria/baoba-cine-2018/baobacine_02.webp",
+        "alt": "Cartaz Danças do Oeste Africano com Juliana Zacarias",
+        "credit": "Release artístico DanzÁfrica Mandén"
+      }
+    ]
+  },
+  {
+    "id": "b1ad458e-c2f6-4f19-aa3b-bc84453f664f",
+    "slug": "sonora-festival-internacional-de-compositoras-olinda-2019",
+    "title": "Sonora – Festival Internacional de Compositoras - Olinda - 2019",
+    "summary": "Sonora – Festival Internacional de Compositoras, realizado no Solar da Marquesa e no Mercado da Ribeira em Olinda, Pernambuco, no ano de 2019.",
+    "cover": "",
+    "photos": []
+  }
+]
