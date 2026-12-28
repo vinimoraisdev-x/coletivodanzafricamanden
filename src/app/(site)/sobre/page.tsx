@@ -56,6 +56,16 @@ export default async function SobrePage() {
             do Governo de Pernambuco.
           </p>
         </div>
+        <p className="mt-10">
+          <a
+            href="/release/DanzAfrica-Manden-Release-Artistico.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex rounded-full bg-clay px-6 py-3 text-sm uppercase tracking-[0.16em] text-bone"
+          >
+            Abrir release em PDF
+          </a>
+        </p>
       </section>
       <section className="bg-surface py-16">
         <div className="mx-auto max-w-6xl px-5">
