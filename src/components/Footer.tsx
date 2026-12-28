@@ -56,8 +56,21 @@ export function Footer({ site }: { site: Site }) {
           </ul>
         </div>
       </div>
-      <div className="site-footer-note border-t px-5 py-4 text-center text-xs uppercase tracking-[0.16em]">
-        Anke djé, anke bé — que todas e todos se reunam em paz
+      <div className="site-footer-note border-t px-5 py-3 text-center text-sm">
+        <p>© 2027 - Coletivo Danz&apos;África Mandén - Todos os direitos reservados.</p>
+        <p className="site-footer-credit mt-2 flex flex-wrap items-center justify-center gap-1">
+          Desenvolvido por
+          <span className="site-footer-credit-name inline-block transition duration-300 hover:scale-110 hover:rotate-6">
+            <a
+              className="rounded-md px-1 py-1"
+              target="_blank"
+              rel="noreferrer"
+              href="https://api.whatsapp.com/send?phone=5581996395721&text=Ol%C3%A1%20vim%20atrav%C3%A9s%20do%20site%20do%20Coletivo%20Danz%C3%81frica%20Mand%C3%A9n..."
+            >
+              Vini Morais
+            </a>
+          </span>
+        </p>
       </div>
     </footer>
   );

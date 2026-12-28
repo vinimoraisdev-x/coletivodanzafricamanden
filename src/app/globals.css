@@ -1171,7 +1171,34 @@ h3,
 
 .site-footer-note {
   border-color: rgb(241 196 15 / 0.15);
-  color: rgb(247 239 227 / 0.5);
+  color: rgb(247 239 227 / 0.72);
+  line-height: 1.45;
+}
+
+.site-footer-credit {
+  font-size: 0.7rem;
+}
+
+.site-footer-credit,
+.site-footer-credit a,
+[data-theme="light"] .site-footer .site-footer-credit,
+[data-theme="light"] .site-footer .site-footer-credit a {
+  color: var(--clay);
+}
+
+.site-footer-credit a:hover,
+[data-theme="light"] .site-footer .site-footer-credit a:hover {
+  background: var(--clay);
+  color: var(--bone);
+}
+
+.site-footer-credit-name {
+  display: inline-block;
+  transition: transform 300ms;
+}
+
+.site-footer-credit-name:hover {
+  transform: scale(1.1) rotate(6deg);
 }
 
 .admin-bar {
@@ -1316,7 +1343,7 @@ body.has-admin-bar .hero-field {
 
 [data-theme="light"] .site-footer-note {
   border-color: rgb(211 84 0 / 0.2);
-  color: rgb(26 12 8 / 0.55);
+  color: rgb(26 12 8 / 0.7);
 }
 
 [data-theme="light"] .site-header {
