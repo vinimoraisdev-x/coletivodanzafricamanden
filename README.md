@@ -2,6 +2,8 @@
 
 Site institucional do coletivo pernambucano de dança, percussão e canto do oeste africano, feito em Next.js, com CMS editorial próprio.
 
+Demo: [https://coletivodanzafricamanden.vercel.app](https://coletivodanzafricamanden.vercel.app)
+
 ## Como rodar
 
 ```bash
